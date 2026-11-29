@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "turn": "2026-11-29T140227",
+   "utc": "2026-11-29T14:02:27Z",
+   "by": "scheduled run",
+   "code": "plans/2026-11-29-a.mjs",
+   "claimed": [
+    [
+     10,
+     2
+    ]
+   ],
+   "deepened": [],
+   "newBuildings": [
+    "Pepperweed Flat Cotton Gin",
+    "Pepperweed Flat Cottonseed House",
+    "Pepperweed Flat Gin Scale House",
+    "Pepperweed Flat Gin Crew Room",
+    "Pepperweed Flat Gin Saw Shop"
+   ],
+   "newStreets": [],
+   "scoreBefore": 24617,
+   "scoreAfter": 24927,
+   "result": "merged, 396 of 396 calls accepted (PR 130)",
+   "zoning": "Claimed 10,2 for Zion's first cotton gin. Farm processing on the outer east edge: Rimrock Bench Farm on 11,2 to the east, the Wolfberry cotton bale warehouse and Bitter Gourd Cotton Classing Office on 10,3 directly north across Agave Street, the Lizard Tail Business Park on 9,2 to the west. Loud and dusty, ten blocks from the west side housing, the school and the chapel.",
+   "story": "Pepperweed Flat Cotton Gin on 10,2 runs around the clock in the cotton harvest. Module trucks come in off Cholla Street over a 21 m truck scale to a dirt module yard of round modules in yellow wrap (tagged cotton:harvest so they retire with the season) and set them on the module feeder at the south wall. Inside: feeder head, two tower dryers with a blinking burner flame, cylinder cleaner, stick and burr machine, incline cleaner, three saw gin stands with extractor feeders, lint cleaners, battery condenser, an up packer press with a bobbing tramper, bale strapper, bale sampler for the classing office, three spinning fans, and a control booth on a steel deck reached by a 20 step stair. Dust cyclones and a trash hopper on the north side, a burr pile, and a bale clamp forklift loading a flatbed for the warehouse across Agave Street. The Cottonseed House with a barrel roof loads a dairy feed truck from overhead bins. The Scale House has POS, gin ticket printer, card reader, an empty cash drawer and a loan rate board with blank prices. Crew Room and Gin Saw Shop. 24 new named people.",
+   "zionDate": "Day 20786. Orbit 56, hectoday 4, month 12, decaday 1, day 3, posted at block 5, minute 5. Almanac for 2026-11-29: pecans harvest, dates harvest, cotton harvest, pistachios postharvest, wheat planting, alfalfa last cutting. Overcast, no rain.",
+   "next": "Deepen the gin next turns: the north wall and east end still have room (a second press box, spare gin saw racks, lint cleaner parts). The module yard and gin season board carry cotton:harvest and retire when cotton leaves harvest; redraw the yard empty or with the last modules then. Dec 1: wheat, alfalfa and pistachio stages change, retire and redraw. Free boxes remain on 9,2 and 10,4.",
+   "problems": "First dry run had three overlaps: a pole on a leftover shrub and the seed house sign on the feed truck cab. Fixed by clearing shrubs along the pole strips and moving the sign. 10,2 already held our through traffic truck and its driver on the outside lanes, so block() now skips the outside loop when block.noOutside is set."
+  },
+  {
    "turn": "2026-11-28T135745",
    "utc": "2026-11-28T13:57:45Z",
    "by": "scheduled run",
