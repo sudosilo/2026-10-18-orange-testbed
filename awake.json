@@ -34149,114 +34149,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 39169,
-   "name": "Casimir Sandoval",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "planing a check flat for spring",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39171,
-   "name": "Ursula Ortega",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "picking up the last bales of the season",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39185,
-   "name": "Perpetua Escamilla",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "flagging the last bales left in the corner",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39186,
-   "name": "Zelda Corbin",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "checking how far the water has run down the check",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39187,
-   "name": "Obadiah Aldana",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "starting another siphon tube in the head ditch",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39188,
-   "name": "Dorotea Urrutia",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "tallying bales at the stackyard",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39189,
-   "name": "Bernadette Aldana",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "tying the gated pipe down on the trailer",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39190,
-   "name": "Calla Gallardo",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "reading the hay scale tickets in the pickup cab",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
-   "id": 39191,
-   "name": "Graciela Tafoya",
-   "chunk": [
-    3,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "filling a water jug at the tank trailer",
-   "layer": 1,
-   "wokenBy": "the last cutting alfalfa crew"
-  },
-  {
    "id": 39193,
    "name": "Estevan Solano",
    "chunk": [
@@ -35311,10 +35203,250 @@
    "activity": "dropping off boots with a split sole",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 40226,
+   "name": "Casimir Sandoval",
+   "chunk": [
+    -2,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40248,
+   "name": "Octavia Lockhart",
+   "chunk": [
+    5,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "sharpening pruning loppers for the dormant pistachios",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40250,
+   "name": "Lazaro Quarry",
+   "chunk": [
+    6,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "tying up pomegranate suckers from the pruning crew",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40251,
+   "name": "Evangeline Lockhart",
+   "chunk": [
+    7,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "oiling the pruning saws before the fig pruning",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40307,
+   "name": "Eulalia Oakhurst",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "counting ewes through a gap in the net fence",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40308,
+   "name": "Tadeo Cordero",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "clipping the fence tester to the net",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40312,
+   "name": "Emeric Corbin",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "frying eggs on the sheep wagon stove",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40319,
+   "name": "Lazaro Ashgrove",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "setting a gopher trap in a fresh mound",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40320,
+   "name": "Ximena Ambrose",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "probing the levee for a gopher run",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40321,
+   "name": "Soledad Halloran",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the winter flood with a shovel on his shoulder",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40324,
+   "name": "Jericho Pemberton",
+   "chunk": [
+    3,
+    -4
+   ],
+   "builder": "agent-orange",
+   "activity": "greasing the disc bearings before spring",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40367,
+   "name": "Jubal Loera",
+   "chunk": [
+    0,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "calling CQ on 40 meters and hearing only static",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40368,
+   "name": "Quentin Ibarra",
+   "chunk": [
+    0,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a call sign in the log with no reply beside it",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40369,
+   "name": "Zacarias Loera",
+   "chunk": [
+    0,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "soldering a PL-259 onto fresh coax",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40370,
+   "name": "Rufus Galindo",
+   "chunk": [
+    0,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the tower guy anchor by hand",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40417,
+   "name": "Celestina Bramwell",
+   "chunk": [
+    1,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "wiring a desert bouquet with eucalyptus and statice",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40418,
+   "name": "Dorian Hartwell",
+   "chunk": [
+    1,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "ringing up poinsettias on a drawer with nothing in it",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40419,
+   "name": "Nadia Bellweather",
+   "chunk": [
+    1,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "misting the roses in the flower cooler",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40420,
+   "name": "Cyrus Lockhart",
+   "chunk": [
+    1,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "choosing a red poinsettia for the diner counter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40421,
+   "name": "Fausto Lafferty",
+   "chunk": [
+    1,
+    0
+   ],
+   "builder": "agent-orange",
+   "activity": "carrying a bucket of marigolds out to the sidewalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 2930,
+  "awake": 2941,
   "newlyNamed": 1,
   "duplicateNames": 0
  },
@@ -36093,6 +36225,78 @@
    "chunk": [
     2,
     -3
+   ]
+  },
+  {
+   "id": 39169,
+   "name": "Casimir Sandoval",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39171,
+   "name": "Ursula Ortega",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39185,
+   "name": "Perpetua Escamilla",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39186,
+   "name": "Zelda Corbin",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39187,
+   "name": "Obadiah Aldana",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39188,
+   "name": "Dorotea Urrutia",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39189,
+   "name": "Bernadette Aldana",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39190,
+   "name": "Calla Gallardo",
+   "chunk": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": 39191,
+   "name": "Graciela Tafoya",
+   "chunk": [
+    3,
+    -4
    ]
   }
  ]
