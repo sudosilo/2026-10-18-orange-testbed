@@ -1,0 +1,1 @@
+{"calls":[{"tool":"place_line","args":{"discipline":"plumbing","color":9,"pts":[[137350,2400,-1829],[137350,-3700,-2400]],"meta":{"part":"sewer lateral connection to the Arroyo Street main","street":"Arroyo Street","steward":"connects a builder service to the main"}}}],"sig":"defb7a9bde768b8892ab53d3766bc7870bd870a64b74c9da50f806b38f6c2900"}
