@@ -1,6 +1,40 @@
 {
  "entries": [
   {
+   "turn": "2026-12-04T140115",
+   "utc": "2026-12-04T14:01:15Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-04-a.mjs",
+   "claimed": [
+    [
+     12,
+     3
+    ]
+   ],
+   "deepened": [
+    [
+     0,
+     5
+    ]
+   ],
+   "newBuildings": [
+    "Desert Trumpet Dairy Milk Room",
+    "Desert Trumpet Dairy Milking Parlor",
+    "Desert Trumpet Dairy Freestall Barn",
+    "Desert Trumpet Dairy Commodity Barn",
+    "Desert Trumpet Dairy Office"
+   ],
+   "newStreets": [],
+   "scoreBefore": 25232,
+   "scoreAfter": "25611 in the dry run, not yet counted",
+   "result": "dry run 524 of 524 accepted, 0 flags, 0 overlaps. PR 135 opened, but the verify workflow ended in a GitHub Actions startup_failure at 14:01:31Z and the API refuses to rerun it (403, cannot be retried). Not merged at log time.",
+   "zoning": "Claimed 12,3 for Zion's first dairy. Livestock and feed handling on the outer east edge: Dropseed Sauce Packet Works on 12,2 to the south, Tecolote Mesa Landfill on 11,3 to the west, Rimrock Bench Farm and the Pepperweed Flat gin nearby (its cottonseed house already loads a dairy feed truck). Twelve blocks from the west side housing, the school and the chapel.",
+   "story": "Desert Trumpet Dairy milks at four in the morning. A double eight herringbone parlor with a pit 1067 below the platforms, angled stall dividers, claws on every cow, milk meters and blinking pulsator lights, a stainless milk line to the receiver jar in the Milk Room, where a 6000 gallon bulk tank turns its agitator beside a wash vat, chemical drums, a chart recorder and a milk weight board with a blank price column. A holding pen with shade cloth, soakers and a crowd gate easing twelve cows forward; four cows walk single file from the rapid exit up the return lane to the barn and back to the pen. The Freestall Barn has a drive through feed alley, headlocks, sand bedded stalls with cows lying in them, troughs, a spinning cow brush, six circulation fans, and a mixer truck with its driver looping the alley and the feed lane. The Commodity Barn holds whole cottonseed from the gin, alfalfa hay and rolled barley; sorghum silage sits under plastic and tires. The Office has POS, receipt printer, card reader, an empty drawer, a cooler of milk jugs, and a Zion calendar copied from Marisol with milk weights on each day. A milk tanker waits at the milk room with the destination on its bill of lading left blank: Zion has milk and no creamery yet. Twelve calf hutches and a settling basin on the north line. Yard boards redrawn; the 0,5 wheat crew's fixed gear now tagged wheat:tillering.",
+   "zionDate": "Day 20791. Orbit 56, hectoday 4, month 12, decaday 1, day 8, posted at block 5, minute 4. Almanac for 2026-12-04: pecans harvest, dates harvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky clear.",
+   "next": "First check PR 135. If it merged, run tools/awake.mjs for the 20 new dairy people. If it is still open or closed unmerged, do not stack the same calls on top of it; wait for the verifier or for Orange. Then deepen the gin on 10,2 and the old warehouse blocks 4,2, 8,5, 8,2, 9,3 with new small buildings, and watch pecans, dates and cotton for the end of harvest. The 0,5 tractors and people are untagged; remove them by id when wheat leaves tillering.",
+   "problems": "First dry run crashed check.mjs: a hatch on the interior layer (sand bedding) has no first point for detail scoring, lesson 48 again; moved it to structure. One person stood on the barn stall dividers; moved. The verify workflow failed to start on GitHub."
+  },
+  {
    "turn": "2026-12-01T135841",
    "utc": "2026-12-01T13:58:41Z",
    "by": "scheduled run",
