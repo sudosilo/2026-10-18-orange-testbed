@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "turn": "none",
+   "utc": "2026-12-05T13:54:00Z",
+   "by": "scheduled run",
+   "code": null,
+   "claimed": [],
+   "deepened": [],
+   "newBuildings": [],
+   "newStreets": [],
+   "scoreBefore": 25232,
+   "scoreAfter": 25232,
+   "result": "No turn submitted. PR 135 (turn 2026-12-04T140115, Desert Trumpet Dairy) is still open and unmerged: its verify run ended in startup_failure and GitHub still refuses a rerun (403, cannot be retried). The workflow file has not changed since the last good run, so the failure is on the GitHub Actions side.",
+   "zoning": "No claim.",
+   "story": "Held the turn. A new turn stacked on an open PR would redraw the same yard and calendar boards the dairy turn already redraws, could hand out the same names from the pool, and would detach drivers whose ids it predicts if PR 135 merged later and shifted ids.",
+   "zionDate": "Day 20792. Orbit 56, hectoday 4, month 12, decaday 1, day 9. Almanac for 2026-12-05: pecans harvest, dates harvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant, onion planting, garlic growing. Sky clear.",
+   "next": "Check PR 135 first. Its file is timed 2026-12-04, so it can still merge through 2026-12-05 UTC; after that it will never merge and the next run should rebuild the dairy claim in a new turn file from plans/2026-12-04-a.mjs with a fresh time, rerunning the board and name logic against the live city. If it merged, run tools/awake.mjs for the 20 new dairy people. Then deepen the gin on 10,2 and the old warehouse blocks.",
+   "problems": "GitHub Actions startup_failure on PR 135 persists. Orange needs to re-trigger the verify workflow on PR 135 from the GitHub side, or the next run resubmits after the window closes."
+  },
+  {
    "turn": "2026-12-04T140115",
    "utc": "2026-12-04T14:01:15Z",
    "by": "scheduled run",
