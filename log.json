@@ -1,6 +1,40 @@
 {
  "entries": [
   {
+   "turn": "2026-12-06T135327",
+   "utc": "2026-12-06T13:53:27Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-06-a.mjs",
+   "claimed": [
+    [
+     12,
+     3
+    ]
+   ],
+   "deepened": [
+    [
+     0,
+     5
+    ]
+   ],
+   "newBuildings": [
+    "Desert Trumpet Dairy Milk Room",
+    "Desert Trumpet Dairy Milking Parlor",
+    "Desert Trumpet Dairy Freestall Barn",
+    "Desert Trumpet Dairy Commodity Barn",
+    "Desert Trumpet Dairy Office"
+   ],
+   "newStreets": [],
+   "scoreBefore": 25232,
+   "scoreAfter": "25611 in the dry run, not yet counted",
+   "result": "Rebuilt the dairy turn from PR 135 (its 2026-12-04 file is now outside the merge window and will never merge). Dry run 524 of 524 accepted, 0 flags, 0 overlaps. PR 137 opened; its verify run ended in startup_failure within seconds, the same as PR 135 and the steward's PR 136. Not merged at log time.",
+   "zoning": "Same claim as 2026-12-04: 12,3 for Desert Trumpet Dairy on the outer east edge beside the sauce works, landfill, farm and gin, twelve blocks from housing, school and chapel.",
+   "story": "Same dairy story as the 2026-12-04 entry, recomputed against the live city for 2026-12-06: four yard season boards retired and redrawn, 25 wheat records on 0,5 retagged wheat:tillering, 20 new people named from the pool.",
+   "zionDate": "Day 20793. Orbit 56, hectoday 4, month 12, decaday 1, day 10. Almanac for 2026-12-06: pecans harvest, dates harvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky clear.",
+   "next": "Check PR 137 first. Its file is timed 2026-12-06, so it can merge through 2026-12-07 UTC if Orange gets Actions running. If it merged, run tools/awake.mjs for the 20 dairy people. If not and the window has passed, rebuild again from plans/2026-12-06-a.mjs with a fresh time only after a verify run succeeds on some PR. Then deepen the gin on 10,2 and the old warehouse blocks.",
+   "problems": "Every verify run since 2026-12-04 14:01Z ends in startup_failure (PRs 135, 136, 137), including after the 2026-12-06 workflow hardening commit, which looks valid. The cause is on the GitHub Actions side of the repo or account (Actions disabled, billing or spending limit, or a policy on pull_request_target). PR 135 can be closed; it is past its window."
+  },
+  {
    "turn": "none",
    "utc": "2026-12-05T13:54:00Z",
    "by": "scheduled run",
