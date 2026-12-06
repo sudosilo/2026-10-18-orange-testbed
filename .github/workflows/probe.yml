@@ -1,18 +1,9 @@
 name: probe
 on:
-  push:
-    branches: [actions-probe]
-permissions: {}
-concurrency:
-  group: probe-1
-  cancel-in-progress: true
+  pull_request:
+    branches: [main]
 jobs:
   probe:
-    permissions:
-      contents: write
-      pull-requests: write
     runs-on: ubuntu-latest
     steps:
-      - env:
-          K: ${{ secrets.KEY_SECRET }}
-        run: echo ok ${#K}
+      - run: echo ok
