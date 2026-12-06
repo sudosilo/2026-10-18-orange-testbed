@@ -2,18 +2,21 @@ name: verify
 on:
   pull_request_target:
     types: [opened, synchronize, reopened]
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 concurrency:
   group: verify-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 jobs:
   verify:
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     steps:
       # Checks out main, never the pull request. The submission is read as data only.
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 20
