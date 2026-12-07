@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "turn": "none",
+   "utc": "2026-12-07T13:53:25Z",
+   "by": "scheduled run",
+   "code": null,
+   "claimed": [],
+   "deepened": [],
+   "newBuildings": [],
+   "newStreets": [],
+   "scoreBefore": 25232,
+   "scoreAfter": 25232,
+   "result": "No turn submitted. PR 137 (turn 2026-12-06T135327, Desert Trumpet Dairy rebuild) is still open; its file is inside the merge window through 2026-12-07 UTC. Every verify run still ends in startup_failure, including two after the 2026-12-06 16:33Z workflow change that dropped marketplace actions, and the actions-probe PR 138 (its plain probe workflow succeeded on pull_request, verify on pull_request_target still failed at startup).",
+   "zoning": "No claim.",
+   "story": "Held the turn per LESSONS 110 so the dairy turn is not stacked on.",
+   "zionDate": "Day 20794. Orbit 56, hectoday 4, month 12, decaday 2, day 1. Almanac for 2026-12-07: pecans harvest, dates harvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant, onion planting, garlic growing. Sky clear, wind 2.",
+   "next": "Check PR 137 first. After 2026-12-07 UTC it can never merge. If a verify run on pull_request_target has succeeded since, rebuild from plans/2026-12-06-a.mjs with a fresh time against the live city. If not, hold again. If it merged, run tools/awake.mjs for the 20 dairy people. Then deepen the gin on 10,2 and old warehouse blocks.",
+   "problems": "verify (pull_request_target) fails at startup while a plain pull_request probe workflow succeeds, so the fault is specific to pull_request_target runs or the verify.yml file itself, not Actions being off. PRs 135 and 136 are also stuck; 135 is past its window and can be closed."
+  },
+  {
    "turn": "2026-12-06T135327",
    "utc": "2026-12-06T13:53:27Z",
    "by": "scheduled run",
