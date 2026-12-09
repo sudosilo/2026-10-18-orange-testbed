@@ -35443,11 +35443,347 @@
    "activity": "carrying a bucket of marigolds out to the sidewalk",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 40425,
+   "name": "Desmond Valdivia",
+   "chunk": [
+    -2,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking the dog along the sidewalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40435,
+   "name": "Noemi Jaramillo",
+   "chunk": [
+    -2,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking to the apartments",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40439,
+   "name": "Rosalia Birchfield",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "carrying groceries from the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40443,
+   "name": "Wendell Zepeda",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40451,
+   "name": "Josefina Aldana",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40458,
+   "name": "Noemi Pemberton",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "shopping for groceries",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40462,
+   "name": "Beatriz Merriweather",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "shopping at the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40468,
+   "name": "Delfina Garnett",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "strolling to the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40607,
+   "name": "Juniper Iverson",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a milk sample with a dipper for the hauler",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40608,
+   "name": "Calla Varela",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the tank thermometer at 38 degrees",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40732,
+   "name": "Lazaro Orozco",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "dipping teats down the north side of the pit",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40733,
+   "name": "Elodie Marquez",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "hanging a milking claw on cow number 214",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40734,
+   "name": "Emeric Whitlock",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "stripping a quarter into the strip cup",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40755,
+   "name": "Pascual Benavides",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pushing up the last cows with a sorting stick",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40854,
+   "name": "Ximena Cordero",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "driving the mixer truck down the feed alley",
+   "layer": 1,
+   "wokenBy": "the first milking at Desert Trumpet"
+  },
+  {
+   "id": 40855,
+   "name": "Saul Greenhalgh",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pushing up feed with a rubber tire scraper",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40856,
+   "name": "Elodie Duquesne",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "checking a cow tag number against the vet list",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40857,
+   "name": "Osric Elkhart",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "scraping the north alley toward the flush gutter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40890,
+   "name": "Magdalena Greenhalgh",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "writing the barley weight on the bay board in pencil",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40891,
+   "name": "Nestor Aldana",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "scooping cottonseed into a bucket to show the nutritionist",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40895,
+   "name": "Lorena Nevarez",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "peeling back the plastic for today's silage face",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40928,
+   "name": "Lucian Lockhart",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "ringing up a gallon of milk with no price on the screen",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40929,
+   "name": "Hollis Varela",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "entering this morning's milk weights cow by cow",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40930,
+   "name": "Gideon Bellweather",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pouring coffee after the four o'clock milking",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40934,
+   "name": "Osric Zepeda",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "hooking the tanker hose to the milk room port",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40935,
+   "name": "Jericho Delacroix",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "staring at the blank destination line on the bill of lading",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40968,
+   "name": "Valentin Delacroix",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "carrying two buckets of milk replacer down the hutch row",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 40969,
+   "name": "Jubal Whitlock",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "bottle feeding a calf born at three this morning",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 2941,
-  "newlyNamed": 1,
+  "awake": 2969,
+  "newlyNamed": 8,
   "duplicateNames": 0
  },
  "retired": [
