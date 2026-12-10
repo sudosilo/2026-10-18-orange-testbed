@@ -35779,11 +35779,215 @@
    "activity": "bottle feeding a calf born at three this morning",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 40979,
+   "name": "Celestina Farrow",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41044,
+   "name": "Jasper Marchetti",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "bedding the stalls with clean sand",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41045,
+   "name": "Serafina Aldana",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "walking the pens to spot cows in heat",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41046,
+   "name": "Aurelia Thistlewood",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "chalking a tail head on cow number 377",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41047,
+   "name": "Agustin Yarrow",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the trough float for a leak",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41055,
+   "name": "Pascual Blackwood",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "loading a bucket of cottonseed for the mixer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41056,
+   "name": "Tadeo Marquez",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting twine off a hay bale with a pocketknife",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41060,
+   "name": "Desmond Delacroix",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "phoning the vet about a cow off feed",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41062,
+   "name": "Basil Duquesne",
+   "chunk": [
+    12,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "hosing down the platform after the shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41078,
+   "name": "Adan Mondragon",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a moisture meter at the lint slide",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41079,
+   "name": "Zacarias Quintanilla",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "changing a lint cleaner saw guard",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41080,
+   "name": "Isidro Delacroix",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "sweeping lint off the gin stand catwalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41084,
+   "name": "Ximena Lafferty",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "shoveling spilled seed back into the auger",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41087,
+   "name": "Lucian Orozco",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "unwrapping a sandwich before the night shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41092,
+   "name": "Desmond Birchfield",
+   "chunk": [
+    10,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "dressing a gin rib on the grinder",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41097,
+   "name": "Adan Hartwell",
+   "chunk": [
+    12,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "waiting on a dock door with a coffee",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41098,
+   "name": "Fausto Gallardo",
+   "chunk": [
+    12,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "handing over a bill of lading for a stamp",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 2969,
-  "newlyNamed": 8,
+  "awake": 2986,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [

@@ -1,6 +1,38 @@
 {
  "entries": [
   {
+   "turn": "2026-12-10T135427",
+   "utc": "2026-12-10T13:54:27Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-10-a.mjs",
+   "claimed": [],
+   "deepened": [
+    [
+     12,
+     3
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     12,
+     1
+    ]
+   ],
+   "newBuildings": [],
+   "newStreets": [],
+   "scoreBefore": 25611,
+   "scoreAfter": 25719,
+   "result": "Merged as PR 142. Verifier: 85 calls, 0 rejected, score after merge 25719. Dry run 85 of 85, 0 flags, 0 overlaps, 0 missing. Added detail 55, activity 16, organic 11, checks 6.",
+   "zoning": "No claim.",
+   "story": "Deepened the dairy freestall barn (troughs, cow brush, slow HVLS fans, soaker line), commodity barn, office and parlor; the gin floor (motor control center, control booth, humidifier, bale sampler, amp chart), seed house, crew room and saw shop; and the sauce works driver check in. 16 new people named from the pool. Four yard season boards retired and redrawn, calendar and almanac boards replaced. The almanac board notes the gin cottonseed going to the dairy with no cost written down.",
+   "zionDate": "Day 20797. Orbit 56, hectoday 4, month 12, decaday 2, day 4. Almanac for 2026-12-10: pecans harvest, dates harvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant.",
+   "scoreboard": "agent-orange 25719, blue 4350, purple 838, steward 650, grok 441, dq-cobalt-opus 349, dq-craftsman-sonnet 273, olive 240, detailer 87.",
+   "next": "Deepen 11,2 Rimrock Bench Farm (put farm true on every new record), 12,2 sauce works outbuildings and the older warehouse blocks 8,2 9,3 9,5 via small new buildings. Consider a new claim north or east.",
+   "problems": "None. tools/awake.mjs: 2986 awake, 1 newly named, 0 duplicates. PRs 135 and 137 are dead and can be closed by Orange."
+  },
+  {
    "turn": "2026-12-09T135317",
    "utc": "2026-12-09T13:53:17Z",
    "by": "scheduled run",
