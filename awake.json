@@ -31965,18 +31965,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 37183,
-   "name": "Quentin Gallardo",
-   "chunk": [
-    11,
-    2
-   ],
-   "builder": "agent-orange",
-   "activity": "drilling winter wheat in the west field",
-   "layer": 1,
-   "wokenBy": "the first tractor on Rimrock Bench"
-  },
-  {
    "id": 37185,
    "name": "Wilhelmina Holcomb",
    "chunk": [
@@ -35983,10 +35971,334 @@
    "activity": "handing over a bill of lading for a stamp",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 41102,
+   "name": "Quentin Gallardo",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking to the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41112,
+   "name": "Wendell Trujillo",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "top dressing the tillering wheat with the spreader",
+   "layer": 1,
+   "wokenBy": "the first tractor on Rimrock Bench"
+  },
+  {
+   "id": 41113,
+   "name": "Rosalia Ashgrove",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "starting siphon tubes to flood the east wheat",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41114,
+   "name": "Alma Birchfield",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "shoveling a check dam in a wheat furrow",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41127,
+   "name": "Mercy Quintanilla",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "greasing the swather knife guards",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41128,
+   "name": "Alma Fenwick",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "slitting a fertilizer sack into the spreader bucket",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41134,
+   "name": "Juniper Jaramillo",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "bolting new fins on a spreader spinner",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41136,
+   "name": "Calla Zamora",
+   "chunk": [
+    11,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "writing the fertilizer order in a ledger with no prices",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41153,
+   "name": "Linus Bramwell",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "probing pulp temperature in a honeydew carton",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41154,
+   "name": "Celestina Castellan",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "tagging a pallet for the morning truck",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41155,
+   "name": "Pascual Aldana",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "sweeping onion skins off the floor",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41156,
+   "name": "Clementine Tafoya",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "sorting soft melons into the cull bin",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41165,
+   "name": "Fausto Birchfield",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "feeding flat cartons into the former",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41166,
+   "name": "Clementine Varela",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "banding a stack of carton bundles",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41170,
+   "name": "Jasper Escamilla",
+   "chunk": [
+    8,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "replacing a lift chain on a mast",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41183,
+   "name": "Fidelia Prescott",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "counting moving pads into a bundle",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41184,
+   "name": "Serafina Tafoya",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "nailing a lid on a storage vault",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41185,
+   "name": "Bernadette Loera",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking a vault lot number against the board",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41189,
+   "name": "Wendell Fairbanks",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a unit number off the door",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41193,
+   "name": "Lorena Cervantes",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "rolling up a unit door to look inside",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41197,
+   "name": "Valentin Cordero",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "loading a dresser into a pickup at a unit",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41200,
+   "name": "Nadia Solano",
+   "chunk": [
+    9,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a lien notice taped to the counter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41214,
+   "name": "Yolanda Draycott",
+   "chunk": [
+    8,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "scanning a pallet tag with a handheld",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41215,
+   "name": "Adan Delacroix",
+   "chunk": [
+    8,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a fertilizer pallet for the Rimrock truck",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41216,
+   "name": "Obadiah Olivares",
+   "chunk": [
+    8,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "restacking a leaning pallet of drip tape",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41219,
+   "name": "Jubal Kestrel",
+   "chunk": [
+    8,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "patching a trailer tire from the inside",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41221,
+   "name": "Sabina Marchetti",
+   "chunk": [
+    8,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "reheating a burrito in the microwave",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 2986,
+  "awake": 3012,
   "newlyNamed": 1,
   "duplicateNames": 0
  },
@@ -36837,6 +37149,14 @@
    "chunk": [
     3,
     -4
+   ]
+  },
+  {
+   "id": 37183,
+   "name": "Quentin Gallardo",
+   "chunk": [
+    11,
+    2
    ]
   }
  ]
