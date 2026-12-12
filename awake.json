@@ -36295,11 +36295,671 @@
    "activity": "reheating a burrito in the microwave",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 41225,
+   "name": "Elodie Nevarez",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "strolling the sidewalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41228,
+   "name": "Abigail Redfern",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "drum line marching in step",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41229,
+   "name": "Ivo Thistlewood",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "drum line marching in step",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41230,
+   "name": "Itzel Mondragon",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "trumpets playing the town march",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41231,
+   "name": "Calla Elkhart",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "trumpets playing the town march",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41232,
+   "name": "Benito Yarrow",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "tubas booming down the avenue",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41233,
+   "name": "Jericho Hartwell",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "tubas booming down the avenue",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41234,
+   "name": "Remy Mondragon",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "flag twirlers spinning flags",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41235,
+   "name": "Delfina Stillwater",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "flag twirlers spinning flags",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41237,
+   "name": "Silas Underhill",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "kids tossing candy to the crowd",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41238,
+   "name": "Elias Juarez",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "kids tossing candy to the crowd",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41240,
+   "name": "Mercy Olivares",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "decorated bikes with streamers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41241,
+   "name": "Linus Farrow",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "decorated bikes with streamers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41242,
+   "name": "Nadia Tafoya",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "decorated bikes with streamers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41243,
+   "name": "Lorena Bramwell",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "decorated bikes with streamers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41245,
+   "name": "Linus Cordero",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "waving a little flag",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41246,
+   "name": "Abigail Lockhart",
+   "chunk": [
+    2,
+    -2
+   ],
+   "builder": "steward",
+   "activity": "cheering for the band",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41247,
+   "name": "Cyrus Elkhart",
+   "chunk": [
+    2,
+    0
+   ],
+   "builder": "steward",
+   "activity": "holding a toddler up to see",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41248,
+   "name": "Obadiah Urrutia",
+   "chunk": [
+    2,
+    1
+   ],
+   "builder": "steward",
+   "activity": "filming the floats",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41249,
+   "name": "Octavia Fenwick",
+   "chunk": [
+    2,
+    3
+   ],
+   "builder": "steward",
+   "activity": "catching candy",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41250,
+   "name": "Elodie Saldana",
+   "chunk": [
+    2,
+    5
+   ],
+   "builder": "steward",
+   "activity": "clapping along to the drums",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41251,
+   "name": "Ursula Delacroix",
+   "chunk": [
+    2,
+    6
+   ],
+   "builder": "steward",
+   "activity": "sitting on a folding chair",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41252,
+   "name": "Thaddeus Oakhurst",
+   "chunk": [
+    2,
+    8
+   ],
+   "builder": "steward",
+   "activity": "pointing at the fire engine",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41253,
+   "name": "Hazel Zepeda",
+   "chunk": [
+    2,
+    8
+   ],
+   "builder": "steward",
+   "activity": "waving a little flag",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41254,
+   "name": "Saul Yarrow",
+   "chunk": [
+    2,
+    7
+   ],
+   "builder": "steward",
+   "activity": "cheering for the band",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41255,
+   "name": "Serafina Ortega",
+   "chunk": [
+    2,
+    5
+   ],
+   "builder": "steward",
+   "activity": "holding a toddler up to see",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41256,
+   "name": "Ximena Redfern",
+   "chunk": [
+    2,
+    4
+   ],
+   "builder": "steward",
+   "activity": "filming the floats",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41257,
+   "name": "Serafina Valdivia",
+   "chunk": [
+    2,
+    2
+   ],
+   "builder": "steward",
+   "activity": "catching candy",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41258,
+   "name": "Obadiah Greenhalgh",
+   "chunk": [
+    2,
+    0
+   ],
+   "builder": "steward",
+   "activity": "clapping along to the drums",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41259,
+   "name": "Eulalia Saldana",
+   "chunk": [
+    2,
+    -1
+   ],
+   "builder": "steward",
+   "activity": "sitting on a folding chair",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41260,
+   "name": "Nadia Zepeda",
+   "chunk": [
+    2,
+    -3
+   ],
+   "builder": "steward",
+   "activity": "pointing at the fire engine",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41288,
+   "name": "Linus Ledesma",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting a stick of copper pipe to length",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41289,
+   "name": "Serafina Wainwright",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "threading a black iron nipple",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41290,
+   "name": "Nestor Duquesne",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "counting stucco bags for a jobsite order",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41291,
+   "name": "Dalia Aldana",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "swapping a propane bottle on a forklift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41296,
+   "name": "Agustin Draycott",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a part number out of the catalog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41318,
+   "name": "Florian Iverson",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "wrapping a pallet of motor oil cases",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41319,
+   "name": "Tobias Gallardo",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "sweeping up a torn bag of gypsum",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41320,
+   "name": "Silas Hartwell",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the loading schedule for door three",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41321,
+   "name": "Jasper Gallardo",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "counting drip tape reels for a farm order",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41323,
+   "name": "Wendell Valdivia",
+   "chunk": [
+    9,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a trailer seal number in the log",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41328,
+   "name": "Eamon Loera",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "picking up a course catalog for the driver class",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41332,
+   "name": "Alma Bramwell",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "turning the impeller of a cutaway pump by hand",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41336,
+   "name": "Rosalia Quarry",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a gusset plate off a burned truss",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41340,
+   "name": "Cyrus Inglewood",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "looking up a placard number in the orange book",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41354,
+   "name": "Nestor Ashgrove",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "sharpening a chainsaw chain on a bench vise",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41355,
+   "name": "Soledad Benavides",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "counting cribbing blocks for the extrication drill",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41356,
+   "name": "Mireya Stillwater",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "folding a salvage cover the academy way",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41358,
+   "name": "Marcelo Juarez",
+   "chunk": [
+    6,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "timing a recruit through the maze",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41366,
+   "name": "Tobias Bramwell",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "reading steam pressure off the boiler gauge",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41369,
+   "name": "Nestor Pemberton",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "dipping a ph strip in the outflow sample",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41371,
+   "name": "Beatriz Lafferty",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "waving a mustard tanker through the gate",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41374,
+   "name": "Pascual Solano",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "tasting three hot sauces against the standard",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41384,
+   "name": "Osric Kestrel",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "testing the metal detector with a steel wand",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41385,
+   "name": "Obadiah Castellan",
+   "chunk": [
+    12,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "hosing relish off the floor drain grate",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3012,
-  "newlyNamed": 1,
+  "awake": 3067,
+  "newlyNamed": 31,
   "duplicateNames": 0
  },
  "retired": [
