@@ -37003,11 +37003,515 @@
    "activity": "punching a time card at the end of the night shift",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 41545,
+   "name": "Linus Aldana",
+   "chunk": [
+    -1,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "standing by the cottage",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41642,
+   "name": "Valentin Whitlock",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "riding the 12 home with a bag of groceries",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41643,
+   "name": "Adan Prescott",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "night nurse riding the 12 to her shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41644,
+   "name": "Bernadette Barrientos",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "waiting under the blue canopy for the 12",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41645,
+   "name": "Eulalia Trujillo",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "reading the lit route map at the stop",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41646,
+   "name": "Adan Fairbanks",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "waiting for the 12 after getting stitches",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41647,
+   "name": "Wilhelmina Galindo",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "holding a prescription bag, watching for the bus",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41735,
+   "name": "Micah Merriweather",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "clerk ringing up coffee and a lottery ticket",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41736,
+   "name": "Rosalia Blackwood",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "cab driver paying for gas station coffee",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41737,
+   "name": "Calla Draycott",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "restocking chips on aisle one at three in the morning",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41738,
+   "name": "Ivo Galindo",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "picking a cold sports drink from the cooler",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41739,
+   "name": "Thaddeus Whitlock",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "filling a travel mug at the coffee bar",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41740,
+   "name": "Eulalia Larkspur",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "carrying snacks over to a friend in the clinic",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41840,
+   "name": "Wendell Corbin",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "checking in a feverish toddler and her dad",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41841,
+   "name": "Abigail Oakhurst",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "night receptionist typing in the intake form",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41842,
+   "name": "Eamon Trujillo",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "holding an ice pack to a sprained wrist",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41843,
+   "name": "Florian Prescott",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "dozing in a waiting chair with a hood up",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41844,
+   "name": "Wilhelmina Kincaid",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "doctor listening to a cough in exam room one",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41845,
+   "name": "Nadia Delacroix",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "patient on the exam table getting a finger splinted",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41846,
+   "name": "Pascual Yarrow",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "charge nurse sorting the night charts",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41847,
+   "name": "Delfina Mondragon",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "paramedic restocking the ambulance between calls",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41848,
+   "name": "Dalia Garnett",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "nurse walking a patient back to exam three",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41945,
+   "name": "Cyrus Zepeda",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "sitting on the stoop watching the bus lights go by",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41946,
+   "name": "Ignacio Sheffield",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "kid finishing homework at the kitchen table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41947,
+   "name": "Anselmo Ibarra",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "warming leftovers after a late shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41948,
+   "name": "Benito Valdivia",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "night owl reading in bed with the lamp on",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 41949,
+   "name": "Mercy Birchfield",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "heading to the Palo Verde stop in scrubs",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42023,
+   "name": "Lucian Zepeda",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "late night host taking a call from a trucker",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42024,
+   "name": "Ignacio Bramwell",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "producer cueing up the next record",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42025,
+   "name": "Octavia Zepeda",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "pulling a vinyl request from the library",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42026,
+   "name": "Mercy Carrow",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "brewing the third pot of coffee tonight",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42027,
+   "name": "Mireya Marquez",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "fan dropping off a song request at the lobby door",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42052,
+   "name": "Macario Olivares",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "couple sharing fries from the market on the bench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42053,
+   "name": "Leocadia Oakhurst",
+   "chunk": [
+    1,
+    -3
+   ],
+   "builder": "dq-cobalt-opus",
+   "activity": "walking the courtyard loop to settle a newborn",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42148,
+   "name": "Rosalia Mondragon",
+   "chunk": [
+    3,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "brushing out the fire road with a chainsaw",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42153,
+   "name": "Noemi Hartwell",
+   "chunk": [
+    5,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "raking cut brush off the fire road",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42158,
+   "name": "Zacarias Varela",
+   "chunk": [
+    7,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "flagging a washout on the fire road",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42161,
+   "name": "Gideon Castellan",
+   "chunk": [
+    2,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "setting a water bar across the fire road",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42169,
+   "name": "Casimir Marchetti",
+   "chunk": [
+    6,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "measuring the fire road grade with a clinometer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42176,
+   "name": "Adan Gallardo",
+   "chunk": [
+    3,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "lopping juniper limbs over the fire road",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42181,
+   "name": "Hadley Ibarra",
+   "chunk": [
+    5,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the fire road map against the slope",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42186,
+   "name": "Celestina Urrutia",
+   "chunk": [
+    7,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "clearing rocks off the fire road by hand",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3071,
-  "newlyNamed": 1,
+  "awake": 3113,
+  "newlyNamed": 34,
   "duplicateNames": 0
  },
  "retired": [
