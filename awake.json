@@ -37507,11 +37507,359 @@
    "activity": "clearing rocks off the fire road by hand",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 42206,
+   "name": "Elodie Wainwright",
+   "chunk": [
+    -1,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking to the flats",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42297,
+   "name": "Estevan Ashgrove",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "tearing off a scale ticket that shows only the time",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42298,
+   "name": "Micah Coldwater",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "calling the tare weight of an empty date trailer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42334,
+   "name": "Quentin Nightingale",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "calling lot 12, Pecan Hollow Medjools, with no price to call",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42335,
+   "name": "Pascual Sandoval",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "holding up a bidder card with nothing written on it",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42336,
+   "name": "Anselmo Yarrow",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "whispering to the next buyer about what a lot is worth",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42337,
+   "name": "Sabina Zamora",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "tasting a Medjool off the sample table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42338,
+   "name": "Dorian Trujillo",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "chalking the pecan lot weight on the board",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42339,
+   "name": "Macario Bramwell",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "printing a settlement slip with only the time on it",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42340,
+   "name": "Ramona Varela",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "waiting at the settlement counter with a scale ticket",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42381,
+   "name": "Jasper Juarez",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "picking split dates off the sorting belt",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42382,
+   "name": "Delfina Merriweather",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "sorting jumbo Medjools from the larges",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42383,
+   "name": "Jasper Kestrel",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "packing jumbo Medjools into an eleven pound flat",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42384,
+   "name": "Juniper Hartwell",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "snapping lids on one pound clamshells",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42385,
+   "name": "Wendell Elkhart",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "waving the forklift in to the bin dumper",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42463,
+   "name": "Dorotea Quintanilla",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "asking where the reefer is supposed to go",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42464,
+   "name": "Ivo Solano",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a bill of lading with the destination blank",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42465,
+   "name": "Thaddeus Marquez",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the reefer temperature log at dock one",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42466,
+   "name": "Basil Nightingale",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "counting date flats on a pallet in rack row 1",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42467,
+   "name": "Graciela Birchfield",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "wearing a freezer coat to check the pecan totes",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42468,
+   "name": "Casimir Trujillo",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "stacking sauce packet cases by lot number",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42505,
+   "name": "Lorena Fairbanks",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "punching in at the time clock for the second shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42506,
+   "name": "Rufus Gallardo",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "eating a bean burrito at the break table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42527,
+   "name": "Verena Ledesma",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "stapling a new slat into a broken date bin",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42528,
+   "name": "Alma Sandoval",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "stenciling a grower number on a field bin",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42554,
+   "name": "Zacarias Draycott",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "counting empty bins for the next date pick",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42556,
+   "name": "Serafina Saldana",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "easing a load of date bins across the scale",
+   "layer": 1,
+   "wokenBy": "the first lot called at Seepweed Flat"
+  },
+  {
+   "id": 42557,
+   "name": "Ursula Wainwright",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "handing a grower slip through the scale window",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42558,
+   "name": "Ivo Fenwick",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "spotting a reefer back to the cold storage dock",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3113,
-  "newlyNamed": 34,
+  "awake": 3142,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [
