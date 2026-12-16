@@ -33537,66 +33537,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 38680,
-   "name": "Dorotea Aldana",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "driving the picking tower to the next palm",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 38681,
-   "name": "Sabina Northcott",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "cutting a bunch of Medjools into the tower basket",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 38683,
-   "name": "Lorena Wainwright",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "towing full bins to the packing shed",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 38695,
-   "name": "Eamon Delacroix",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "tallying full bins on the headland",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 38696,
-   "name": "Micah Kincaid",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "catching a dropped strand of dates",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 38709,
    "name": "Rufus Delacroix",
    "chunk": [
@@ -37855,10 +37795,370 @@
    "activity": "spotting a reefer back to the cold storage dock",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 42570,
+   "name": "Dorotea Aldana",
+   "chunk": [
+    -2,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "carrying groceries to the cottage",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42717,
+   "name": "Dalia Olivares",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling sticks off the cleaning belt",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42718,
+   "name": "Bernadette Holcomb",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the moisture on a grower sample",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42719,
+   "name": "Josefina Blackwood",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "raking pecans through the pit grate",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42752,
+   "name": "Estevan Elkhart",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "picking shell bits off the halves belt",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42753,
+   "name": "Sabina Underhill",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "setting the cracker gap with a wrench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42754,
+   "name": "Tobias Aldana",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a case of fancy halves",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42755,
+   "name": "Wilhelmina Quintanilla",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "tasting a half for bitterness",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42756,
+   "name": "Beatriz Benavides",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "taping a case and stacking it on the pallet",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42830,
+   "name": "Calla Duquesne",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "printing a pick list for cases with no buyer named",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42831,
+   "name": "Celestina Lockhart",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "signing for a reefer seal with only the time",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42832,
+   "name": "Fidelia Cervantes",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the seal on a reefer door",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42833,
+   "name": "Valentin Madrigal",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "counting cases of halves in the first rack row",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42834,
+   "name": "Zelda Ambrose",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "tying down a tote of in shell pecans",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42859,
+   "name": "Basil Ortega",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a kernel percent on a grower slip",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42860,
+   "name": "Jericho Sandoval",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "waiting at the grower window with a trailer ticket",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42886,
+   "name": "Ramona Juarez",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "clocking in for the cracking shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42887,
+   "name": "Fausto Fenwick",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "peeling an orange at the lunch table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42901,
+   "name": "Esperanza Quarry",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "backing a nut trailer up to the receiving pit",
+   "layer": 1,
+   "wokenBy": "the first cracked pecan at Shadscale"
+  },
+  {
+   "id": 42902,
+   "name": "Remy Underhill",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the thermometer on drying bin two",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42903,
+   "name": "Mireya Bellweather",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "chocking the wheels of a waiting nut trailer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42904,
+   "name": "Josefina Duquesne",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "watching the shell auger fill the pile",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42912,
+   "name": "Bernadette Cervantes",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "lining a flat with wax paper",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42913,
+   "name": "Elias Ortega",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "wheeling a rack of drying trays",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42920,
+   "name": "Quentin Ledesma",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "shrink wrapping a pallet of date flats",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42921,
+   "name": "Elodie Castellan",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "logging the cold room temperature at the shift change",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42929,
+   "name": "Tobias Winslow",
+   "chunk": [
+    4,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting dead fronds off a Medjool with a pole saw",
+   "layer": 1,
+   "wokenBy": "the date picking crew"
+  },
+  {
+   "id": 42930,
+   "name": "Quentin Yarrow",
+   "chunk": [
+    4,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "stripping the old fruit stalks from a palm",
+   "layer": 1,
+   "wokenBy": "the date picking crew"
+  },
+  {
+   "id": 42931,
+   "name": "Jubal Madrigal",
+   "chunk": [
+    4,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "dragging a cut frond to the pile",
+   "layer": 1,
+   "wokenBy": "the date picking crew"
+  },
+  {
+   "id": 42932,
+   "name": "Delfina Inglewood",
+   "chunk": [
+    4,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "pitching fronds onto the trailer",
+   "layer": 1,
+   "wokenBy": "the date picking crew"
   }
  ],
  "counts": {
-  "awake": 3142,
+  "awake": 3167,
   "newlyNamed": 1,
   "duplicateNames": 0
  },
@@ -38957,6 +39257,46 @@
    "chunk": [
     2,
     -3
+   ]
+  },
+  {
+   "id": 38680,
+   "name": "Dorotea Aldana",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 38681,
+   "name": "Sabina Northcott",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 38683,
+   "name": "Lorena Wainwright",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 38695,
+   "name": "Eamon Delacroix",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 38696,
+   "name": "Micah Kincaid",
+   "chunk": [
+    4,
+    3
    ]
   }
  ]
