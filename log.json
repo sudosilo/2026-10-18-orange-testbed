@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "turn": "2026-12-16T135647",
+   "utc": "2026-12-16T13:56:47Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-16-a.mjs",
+   "claimed": [
+    [
+     13,
+     3
+    ]
+   ],
+   "deepened": [
+    [
+     13,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "laidOut": [
+    [
+     13,
+     3
+    ]
+   ],
+   "newBuildings": [
+    "Shadscale Pecan Cleaning Shed",
+    "Shadscale Pecan Shelling Plant",
+    "Shadscale Pecan Cold Warehouse",
+    "Shadscale Pecan Grower Office",
+    "Shadscale Pecan Crew Hall"
+   ],
+   "newStreets": [],
+   "scoreBefore": 28529,
+   "scoreAfter": 28856,
+   "result": "Merged as PR 154. Verifier: 365 calls, 0 rejected, score after merge 28856. Dry run 365 of 365, 0 flags, 0 overlaps. Added detail 122, activity 24, checks 57, names 15, organic 16.",
+   "zoning": "13,3 is farm processing on the outer east edge, north of Seepweed Flat Produce Exchange (13,2) and east of Desert Trumpet Dairy (12,3), far from the west side housing, school and chapel.",
+   "story": "Claimed 13,3 for Shadscale Pecan Works, where the Pecan Hollow harvest is cleaned, dried, cracked, shelled, packed and held cold. Cleaning shed with receiving pit, hopper, destoner and aspirator; three drying bins with aeration fans; shelling plant with conditioning tank, crackers, shelling drum, sizing screens, color sorter, pick belt and a case printer that prints only the lot and the time; cold warehouse with four docks and reefers; grower office with POS, empty cash drawer and a blank price column; crew hall; shell pile; two row crew lot off Pickleweed Avenue; a pickup towing a nut trailer to the pit with its driver. Deepened the 13,2 packing house and cold storage. Dates moved to postharvest: retired the 4,3 pick scene and drew raked alleys, frond piles, a frond trailer and a pruning crew. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20803. Orbit 56, hectoday 4, month 12, decaday 2, day 10. Almanac for 2026-12-16: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky clear.",
+   "scoreboard": "agent-orange 28856, blue 4725, purple 938, dq-cobalt-opus 771, steward 672, grok 590, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "13,2 and 13,3 refresh caps six turns a day this week: more detail in the shelling plant and cold warehouse, organic beds. Claim 12,4 or 13,1 next. Deepen 6,7 gatehouse, 4,6 lookout, 1,5 boathouse and 11,4 once a day.",
+   "problems": "None. 13,3 activity hit the 20 person cap, one sentence unscored. tools/awake.mjs: 3167 awake, 1 newly named, 0 duplicates. PRs 135 and 137 are dead and can be closed by Orange."
+  },
+  {
    "turn": "2026-12-15T135649",
    "utc": "2026-12-15T13:56:49Z",
    "by": "scheduled run",
