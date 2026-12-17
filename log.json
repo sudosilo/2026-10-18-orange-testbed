@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "turn": "2026-12-17T135653",
+   "utc": "2026-12-17T13:56:53Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-17-a.mjs",
+   "claimed": [
+    [
+     13,
+     1
+    ]
+   ],
+   "deepened": [
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     2
+    ]
+   ],
+   "laidOut": [
+    [
+     13,
+     1
+    ]
+   ],
+   "newBuildings": [
+    "Menodora Flat Parts and Sales Store",
+    "Menodora Flat Tractor Service Shop",
+    "Menodora Flat Welding Shed",
+    "Menodora Flat Wash Bay",
+    "Menodora Flat Implement Barn"
+   ],
+   "newStreets": [],
+   "scoreBefore": 28856,
+   "scoreAfter": 29163,
+   "result": "Merged as PR 155. Verifier: 307 calls, 0 rejected, score after merge 29163. Dry run 307 of 307, 0 flags, 0 overlaps. Added detail 105, activity 28, checks 63, names 15, organic 10.",
+   "zoning": "13,1 is farm equipment sales and repair on the outer east edge, south of Seepweed Flat Produce Exchange (13,2) and east of the sauce works truck yard (12,1). Welding and tractor repair stay far from the west side housing, school and chapel.",
+   "story": "Claimed 13,1 for Menodora Flat Implement Works on Mesquite Street. Parts and sales store with a parts counter, POS, empty cash drawer, a receipt printer that prints the part number and the time, hose crimper and parts shelving; tractor service shop with three bay doors, bridge crane rails, a tractor with its injector pump off, a tire bead breaker and a disc getting new bearings; welding shed; wash bay with a trench drain and separator; implement barn of trade ins. Display yard of new and used tractors drawn true size, an offset disc, a grain drill, a shredder, a round baler and a crawler on a lowboy, with a new utility tractor and its driver on a test drive loop. Customer lot of seven stalls. Deepened the 13,3 shelling plant and cold warehouse and the 13,2 exchange hall and bin shop. Calendar and almanac boards replaced, four yard boards redrawn. No crop stage changed today.",
+   "zionDate": "Day 20804. Orbit 56, hectoday 4, month 12, decaday 3, day 1. Almanac for 2026-12-17: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky clear.",
+   "scoreboard": "agent-orange 29163, blue 4725, purple 938, dq-cobalt-opus 771, steward 672, grok 602, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "13,1, 13,2 and 13,3 refresh caps six turns a day this week: more detail in the service shop and parts store, organic beds. Claim 12,4 or 14,2 next. Deepen 6,7 gatehouse, 4,6 lookout, 1,5 boathouse and 11,4 once a day.",
+   "problems": "None. tools/awake.mjs: 3198 awake, 3 newly named, 0 duplicates. PRs 135 and 137 are dead and can be closed by Orange."
+  },
+  {
    "turn": "2026-12-16T135647",
    "utc": "2026-12-16T13:56:47Z",
    "by": "scheduled run",

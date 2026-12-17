@@ -38155,11 +38155,383 @@
    "activity": "pitching fronds onto the trailer",
    "layer": 1,
    "wokenBy": "the date picking crew"
+  },
+  {
+   "id": 42940,
+   "name": "Hollis Ashgrove",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "watering the garden",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42941,
+   "name": "Macario Bellweather",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "tending the brick wall",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 42945,
+   "name": "Linus Juarez",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43042,
+   "name": "Anselmo Northcott",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "test driving a new utility tractor around the yard",
+   "layer": 1,
+   "wokenBy": "the first tractor started at Menodora Flat"
+  },
+  {
+   "id": 43043,
+   "name": "Rufus Coldwater",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the spec sheet on a loader tractor",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43044,
+   "name": "Oralia Thistlewood",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "kicking the tire of a used row crop tractor",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43045,
+   "name": "Tadeo Farrow",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "turning the meter wheel on a grain drill",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43046,
+   "name": "Juniper Larkspur",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "chaining a crawler down on the lowboy",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43077,
+   "name": "Marcelo Hollister",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "looking up a disc bearing on the parts diagram",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43078,
+   "name": "Alba Underhill",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "crimping a hydraulic hose for a waiting farmer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43079,
+   "name": "Estevan Thistlewood",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "leaning on the counter waiting for a fan belt",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43080,
+   "name": "Marcelo Valdivia",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "writing up an order for a grain drill",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43112,
+   "name": "Zacarias Prescott",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling an injector pump off a tractor",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43113,
+   "name": "Dorian Marquez",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "breaking the bead on a rear tractor tire",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43114,
+   "name": "Linus Zamora",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "tapping new bearings into a disc gang",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43115,
+   "name": "Rosalia Bramwell",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "reading fault codes on the diagnostic laptop",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43116,
+   "name": "Silas Olivares",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "cleaning a hydraulic valve in the parts washer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43143,
+   "name": "Obadiah Larkspur",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "welding a crack in a cultivator toolbar",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43144,
+   "name": "Hollis Thistlewood",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting angle iron on the bandsaw",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43164,
+   "name": "Gideon Hollister",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "pressure washing field mud off a disc",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43191,
+   "name": "Rufus Varela",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "chalking a trade in price on a chisel plow",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43193,
+   "name": "Casimir Farrow",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "waving a tractor into bay two",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43194,
+   "name": "Anselmo Elkhart",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "carrying a welded toolbar to the barn",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43208,
+   "name": "Rufus Winslow",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "cracking a sample by hand to check the cracker",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43209,
+   "name": "Mireya Fenwick",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a tray of halves for kernel percent",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43210,
+   "name": "Aurelia Bellweather",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "sweeping shell bits from under the drum",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43219,
+   "name": "Casimir Redfern",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "wrapping a pallet of fancy halves",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43220,
+   "name": "Dorotea Ashgrove",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "tagging a tote with the lot and the time",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43228,
+   "name": "Graciela Ledesma",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "cracking a sample pecan on the table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43229,
+   "name": "Saul Ambrose",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "chalking tomorrow lots on the notice board",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43234,
+   "name": "Florian Aldana",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "nailing a new slat into a date bin",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3167,
-  "newlyNamed": 1,
+  "awake": 3198,
+  "newlyNamed": 3,
   "duplicateNames": 0
  },
  "retired": [
