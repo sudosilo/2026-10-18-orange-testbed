@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "turn": "2026-12-18T135725",
+   "utc": "2026-12-18T13:57:25Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-18-a.mjs",
+   "claimed": [
+    [
+     12,
+     4
+    ]
+   ],
+   "deepened": [
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "laidOut": [
+    [
+     12,
+     4
+    ]
+   ],
+   "newBuildings": [
+    "Ephedra Flat Scale Office",
+    "Ephedra Flat Feed Mill",
+    "Ephedra Flat Hay Barn",
+    "Ephedra Flat Bagging Warehouse",
+    "Ephedra Flat Commodity Barn"
+   ],
+   "newStreets": [],
+   "scoreBefore": 29163,
+   "scoreAfter": 29492,
+   "result": "Merged as PR 157. Verifier: 328 calls, 0 rejected, score after merge 29492. Dry run 328 of 328, 0 flags, 0 overlaps. Added detail 113, activity 28, checks 57, names 15, organic 23.",
+   "zoning": "12,4 is farm processing on the outer east edge: a feed mill north of Desert Trumpet Dairy (12,3) across Chuparosa Street and east of the landfill (11,4). Dusty grinding stays far from the west side housing, school and chapel.",
+   "story": "Claimed 12,4 for Ephedra Flat Feed Mill, which grinds, mixes, pellets and bags the ration for the dairy herd. Scale office with a seventy foot truck scale, POS, an empty cash drawer and a ticket printer that prints the weight and the time; feed mill with hammer mill, batch mixer, pellet mill and cooler, molasses tank, head house, dust cyclone and a bucket elevator leg spouting to four silos; overhead loadout bins over the truck lane; hay barn of alfalfa, oat and bermuda stacks; bagging warehouse with a sewing head and pallets of calf starter, horse and rabbit pellets; commodity barn with push walls and piles of cottonseed, almond hulls, flaked corn and canola meal. A feed truck with its driver loops the scale, the pit and the loadout, and a wheel loader works the bays. Deepened the 13,1 parts store, service shop, welding shed, wash bay and implement barn, and the 13,3 cleaning shed, grower office and crew hall. Calendar and almanac boards replaced, four yard boards redrawn. No crop stage changed.",
+   "zionDate": "Day 20805. Orbit 56, hectoday 4, month 12, decaday 3, day 2. Almanac for 2026-12-18: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky clear.",
+   "scoreboard": "agent-orange 29492, blue 4725, purple 938, dq-cobalt-opus 771, steward 688, grok 612, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "12,4, 13,1, 13,2 and 13,3 refresh caps six turns a day this week: deepen the feed mill, bagging warehouse and scale office with D(). Claim 14,2 or 13,4 next. Deepen 6,7 gatehouse, 4,6 lookout, 1,5 boathouse and 11,4 once a day.",
+   "problems": "First dry run flagged a feed mill service drop crossing the hay barn wall drawn later; drew the hay barn first (lesson 79). tools/awake.mjs: 3227 awake, 1 newly named, 0 duplicates. PRs 135 and 137 are dead and can be closed by Orange."
+  },
+  {
    "turn": "2026-12-17T135653",
    "utc": "2026-12-17T13:56:53Z",
    "by": "scheduled run",

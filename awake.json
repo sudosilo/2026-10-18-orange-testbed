@@ -38527,11 +38527,359 @@
    "activity": "nailing a new slat into a date bin",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 43239,
+   "name": "Noemi Northcott",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "heading to the flats",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43464,
+   "name": "Silas Aldana",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the net weight off the scale indicator",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43465,
+   "name": "Thaddeus Greenhalgh",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "taking a phone order for calf starter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43466,
+   "name": "Eamon Wainwright",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "handing a load ticket up through the scale window",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43485,
+   "name": "Elias Marquez",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "probing a big bale for moisture",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43486,
+   "name": "Elodie Thistlewood",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "counting the bales left in the third cutting",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43512,
+   "name": "Zacarias Ortega",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "feeding a sack of minerals into the micro scale",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43513,
+   "name": "Aurelia Kincaid",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "watching the amps on the hammer mill",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43514,
+   "name": "Cyrus Escamilla",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a sample from the mixer gate",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43515,
+   "name": "Dorotea Hollister",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "greasing the pellet mill rollers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43549,
+   "name": "Josefina Ledesma",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "sewing a calf starter sack shut",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43550,
+   "name": "Gideon Ambrose",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "stacking feed sacks five high on a pallet",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43570,
+   "name": "Jubal Nightingale",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the almond hull pile for mold",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43571,
+   "name": "Ignacio Lafferty",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the bay tags for the night ration",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43573,
+   "name": "Cyrus Bramwell",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a load of mixed ration across the scale",
+   "layer": 1,
+   "wokenBy": "the hammer mill at Ephedra Flat spun up"
+  },
+  {
+   "id": 43575,
+   "name": "Juniper Halloran",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "running the loader between the bays and the pit",
+   "layer": 1,
+   "wokenBy": "the hammer mill at Ephedra Flat spun up"
+  },
+  {
+   "id": 43576,
+   "name": "Elodie Draycott",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "waving the feed truck under the loadout bins",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43577,
+   "name": "Celestina Caballero",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "sweeping spilled corn off the pit grate",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43588,
+   "name": "Amos Nevarez",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "matching an old filter to a new one by the box",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43589,
+   "name": "Dorotea Prescott",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a seed catalog by the coffee pot",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43602,
+   "name": "Yolanda Halloran",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "checking valve lash on the pulled diesel",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43603,
+   "name": "Ursula Orozco",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "airing up a front tire in the cage",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43604,
+   "name": "Estevan Zamora",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "writing engine hours on a repair order",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43610,
+   "name": "Yolanda Quintanilla",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "grinding a weld smooth on a hitch pin",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43613,
+   "name": "Serafina Trujillo",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "squeegeeing water toward the trench drain",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43619,
+   "name": "Eulalia Bellweather",
+   "chunk": [
+    13,
+    1
+   ],
+   "builder": "agent-orange",
+   "activity": "measuring the width of a used blade",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43626,
+   "name": "Elodie Prescott",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "scooping a sample of field run pecans",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43632,
+   "name": "Isidro Garnett",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "reading a lot tally to a grower",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43637,
+   "name": "Micah Sheffield",
+   "chunk": [
+    13,
+    3
+   ],
+   "builder": "agent-orange",
+   "activity": "warming a burrito in the microwave",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3198,
-  "newlyNamed": 3,
+  "awake": 3227,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [
