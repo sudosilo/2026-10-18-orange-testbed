@@ -38875,11 +38875,323 @@
    "activity": "warming a burrito in the microwave",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 43812,
+   "name": "Valentin Trujillo",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "selecting produce at the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43814,
+   "name": "Zacarias Larkspur",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "checking out at the counter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43954,
+   "name": "Calla Hollister",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling six range steers to the unloading chute",
+   "layer": 1,
+   "wokenBy": "the auctioneer at Winterfat Flat"
+  },
+  {
+   "id": 43983,
+   "name": "Perpetua Hollister",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "checking in a consignor with six head",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 43984,
+   "name": "Aurelia Sheffield",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "writing up a settlement sheet with no amounts",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44013,
+   "name": "Pascual Ravenhill",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "eating chili at the counter between lots",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44014,
+   "name": "Verena Fairbanks",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "flipping hamburger patties on the griddle",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44015,
+   "name": "Macario Fenwick",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "pouring coffee for a buyer at the counter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44032,
+   "name": "Zelda Zepeda",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "matching a hip brand to the brand book",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44033,
+   "name": "Remy Ortega",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "waiting for a brand certificate",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44067,
+   "name": "Rufus Whitlock",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "raising a bidder card for a pen of heifers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44068,
+   "name": "Thaddeus Benavides",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "writing weights in a sale catalog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44069,
+   "name": "Gideon Thistlewood",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "working a cow around the ring with a sorting stick",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44070,
+   "name": "Ximena Trujillo",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "opening the in gate for the next lot",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44071,
+   "name": "Mercy Elkhart",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "pushing steers up the alley from the pens",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44072,
+   "name": "Linus Lockhart",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "chanting the bid on a pen of Holstein calves",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44094,
+   "name": "Ivo Quarry",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "pressure washing the floor of a stock trailer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44096,
+   "name": "Thaddeus Blackwood",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "counting heifers through the gate with a tally clicker",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44097,
+   "name": "Juniper Ortega",
+   "chunk": [
+    13,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "swinging an alley gate shut behind the steers",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44105,
+   "name": "Isidro Saldana",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a pellet sample for durability",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44113,
+   "name": "Celestina Hartwell",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "wrapping a pallet of horse pellets",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44119,
+   "name": "Juniper Merriweather",
+   "chunk": [
+    12,
+    4
+   ],
+   "builder": "agent-orange",
+   "activity": "pushing almond hulls back into the bay with a broom",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44129,
+   "name": "Gideon Elkhart",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "stacking postharvest bins for the off season",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44130,
+   "name": "Desmond Marquez",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "counting the last clamshell cases of the season",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44133,
+   "name": "Mercy Holcomb",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "closing out the date season ledger",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44137,
+   "name": "Eulalia Castellan",
+   "chunk": [
+    13,
+    2
+   ],
+   "builder": "agent-orange",
+   "activity": "hanging a hairnet on a locker for the last time",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3227,
-  "newlyNamed": 1,
+  "awake": 3253,
+  "newlyNamed": 2,
   "duplicateNames": 0
  },
  "retired": [
