@@ -1,6 +1,53 @@
 {
  "entries": [
   {
+   "turn": "2026-12-20T135633",
+   "utc": "2026-12-20T13:56:33Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-20-a.mjs",
+   "claimed": [
+    [
+     14,
+     2
+    ]
+   ],
+   "deepened": [
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     1
+    ]
+   ],
+   "laidOut": [
+    [
+     14,
+     2
+    ]
+   ],
+   "newBuildings": [
+    "Burrobrush Flat Ditch Rider Garage",
+    "Burrobrush Flat Pump Repair Shop",
+    "Burrobrush Flat Meter and Gate Shop",
+    "Burrobrush Flat Pipe Barn",
+    "Burrobrush Flat Irrigation District Office"
+   ],
+   "newStreets": [
+    "Lotebush Avenue"
+   ],
+   "scoreBefore": 29823,
+   "scoreAfter": 30083,
+   "result": "Merged as PR 161. Verifier: 272 calls, 0 rejected, score after merge 30083. Dry run 272 of 272, 0 flags, 0 overlaps. Added detail 91, activity 18, checks 51, names 16, organic 10.",
+   "zoning": "14,2 is a utility yard on the outer east edge: the irrigation district east of Seepweed Flat Produce Exchange (13,2). Pump repair, welding and pipe stacking stay far from the west side housing, school and chapel.",
+   "story": "Claimed 14,2 for Burrobrush Flat Irrigation District yard on Cholla Street, with Lotebush Avenue named as the new east street. District office with a water order counter, POS, an empty cash drawer, a receipt printer that prints the water order and the time, a canal levels screen and a water turn board counted in Zion minutes and blocks; ditch rider garage with a headgate key board; pump repair shop with a turbine pump pulled from well seven, bowl assembly, hollow shaft motor, lathe and bridge crane; meter and gate shop with a calibration flume and a slide gate on the welding table; pipe barn of PVC, gated pipe and siphon tubes. Yard holds three piles of idle irrigation pipe, a well drilling rig with its mast down, a backhoe, two portable toilets, ditch rider pickups and a water truck with its driver on a dust pass. Deepened 13,4 auction office, cafe, sale barn and brand office, and 13,1 welding shed, wash bay and implement barn. Calendar and almanac boards replaced, four yard boards redrawn. Calendar board now says overcast when the weather kind is overcast.",
+   "zionDate": "Day 20807. Orbit 56, hectoday 4, month 12, decaday 3, day 4. Almanac for 2026-12-20: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky overcast.",
+   "scoreboard": "agent-orange 30083, blue 4725, purple 938, dq-cobalt-opus 771, steward 767, grok 635, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "14,2, 13,4, 13,1 refresh caps six turns a day this week: deepen the pump repair shop, district office and gate shop with D(). Claim 14,3, 14,1 or 12,5 next. Deepen 6,7 gatehouse, 4,6 lookout, 1,5 boathouse and 11,4 once a day.",
+   "problems": "None. tools/awake.mjs: 3303 awake, 32 newly named, 0 duplicates. PRs 135 and 137 are dead and can be closed by Orange."
+  },
+  {
    "turn": "2026-12-19T135756",
    "utc": "2026-12-19T13:57:56Z",
    "by": "scheduled run",
