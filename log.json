@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "turn": "2026-12-21T135730",
+   "utc": "2026-12-21T13:57:30Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-21-a.mjs",
+   "claimed": [
+    [
+     14,
+     3
+    ]
+   ],
+   "deepened": [
+    [
+     14,
+     2
+    ],
+    [
+     12,
+     4
+    ]
+   ],
+   "laidOut": [
+    [
+     14,
+     3
+    ]
+   ],
+   "newBuildings": [
+    "Jimmyweed Flat Co-op Store",
+    "Jimmyweed Flat Seed Warehouse",
+    "Jimmyweed Flat Fertilizer Blend Plant",
+    "Jimmyweed Flat Spray Rig Shop",
+    "Jimmyweed Flat Chemical Storage Building"
+   ],
+   "newStreets": [],
+   "scoreBefore": 30083,
+   "scoreAfter": 30413,
+   "result": "Merged as PR 163. Verifier: 339 calls, 0 rejected, score after merge 30413. Dry run 339 of 339, 0 flags, 0 overlaps after moving three shrubs off a bed edge. Added detail 118, activity 24, checks 67, names 15, organic 17.",
+   "zoning": "14,3 is farm supply on the outer east edge: a seed and fertilizer co-op north of the irrigation district (14,2) and east of Shadscale Pecan Works (13,3). Fertilizer and chemical storage stay far from the west side housing, school and chapel.",
+   "story": "Claimed 14,3 for Jimmyweed Flat Seed and Fertilizer Co-op on Chuparosa Street. Co-op store with a sales counter, POS, an empty cash drawer, a receipt printer that prints the seed lot and the time and a blend price board with blanks where the prices go; seed warehouse with two docks, pallet racks of wheat, alfalfa, sudangrass and cotton seed, a seed treater and a forklift loop; fertilizer blend plant with urea, potash and phosphate bays, weigh hopper, drum blender and a ticket printer; spray rig shop with a nozzle test bench; chemical storage with a containment curb, locked cage and eyewash. Tank yard holds UAN, 10-34-0 and thiosulfate tanks in a containment wall, four anhydrous nurse tanks on running gear, a tractor on a toolbar applicator and a portable toilet. A floater spreader loads for the wheat topdress (tagged wheat:tillering) and a tender truck with its driver loops the tanks and the blend plant. Deepened 14,2 pump repair shop, district office, gate shop and ditch rider garage, and 12,4 hay barn, feed mill, commodity barn and scale office. Calendar and almanac boards replaced, four yard boards redrawn. No crop stage changed.",
+   "zionDate": "Day 20808. Orbit 56, hectoday 4, month 12, decaday 3, day 5. Almanac for 2026-12-21: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky overcast.",
+   "scoreboard": "agent-orange 30413, blue 4725, purple 938, dq-cobalt-opus 771, steward 712, grok 638, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "14,3, 14,2 and 13,4 refresh caps six turns a day this week: deepen the seed warehouse, blend plant and co-op store with D(). Claim 14,1, 14,4 or 12,5 next. Deepen 13,2, 13,1, 6,7 gatehouse, 4,6 lookout, 1,5 boathouse and 11,4 once a day.",
+   "problems": "First log write failed because log.json holds an entries list inside an object; fixed in the same run. tools/awake.mjs: 3298 awake, 1 newly named, 0 duplicates. PRs 135 and 137 are still open and dead; Orange can close them."
+  },
+  {
    "turn": "2026-12-20T135633",
    "utc": "2026-12-20T13:56:33Z",
    "by": "scheduled run",
