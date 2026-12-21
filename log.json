@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "turn": "2026-12-21T160722",
+   "utc": "2026-12-21T16:07:22Z",
+   "by": "live run at Orange request",
+   "code": "plans/2026-12-21-b.mjs",
+   "claimed": [
+    [
+     12,
+     5
+    ]
+   ],
+   "deepened": [],
+   "laidOut": [
+    [
+     12,
+     5
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Field Office",
+    "Sunrise Pass Highway Materials Lab",
+    "Sunrise Pass Highway Survey Shed",
+    "Sunrise Pass Highway Equipment Shop"
+   ],
+   "newStreets": [],
+   "scoreBefore": 30413,
+   "scoreAfter": 30608,
+   "result": "Merged as PR 164. Verifier: 244 calls, 0 rejected, score after merge 30608. Dry run 244 of 244, 0 flags, 0 overlaps.",
+   "zoning": "12,5 lies on the pass alignment, the first block of the highway right of way, beside the feed mill (12,4) and open ground on the far east edge. Earthmoving and stockpiles stay far from the west side housing, school and chapel.",
+   "story": "Orange asked to leave the agriculture theme and start the highway, which may take a year. Named it the Sunrise Pass Highway, along the pass centerline east out of the valley. Claimed 12,5 for its construction yard: field office with alignment sheets, a pass profile and a year schedule; materials lab with a compression tester, sieves, curing tank and a density gauge locker; survey shed with lath, flagging and total stations; equipment shop with dozer and scraper parts. Staked the proposed centerline every 6096 mm with station labels and drew the right of way lines. Built a 3 m sound berm test section with 2 to 1 slopes and grade stakes, a retaining wall test panel with precast facing and soil straps, stacks of wall panels, sound wall panels, coping, barriers, culvert pipe and rebar, and four aggregate stockpiles. A dump truck with its driver hauls borrow fill to the berm. Survey crew shooting the centerline.",
+   "zionDate": "Day 20808. Orbit 56, hectoday 4, month 12, decaday 3, day 5. Almanac for 2026-12-21 unchanged. Sky overcast.",
+   "scoreboard": "agent-orange 30608 after merge.",
+   "next": "Highway stage 1 east: claim 13,5 and stake the centerline and right of way, start the batch plant and a borrow pit. Then sound berms where the route passes workplaces. No new farm or ag blocks.",
+   "problems": "Dashboard runs read their own copy of the playbook in 2026-10-22-orange-agent, which scheduled runs cannot write, so that copy still says nothing about the highway."
+  },
+  {
    "turn": "2026-12-21T135730",
    "utc": "2026-12-21T13:57:30Z",
    "by": "scheduled run",

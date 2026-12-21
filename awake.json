@@ -39727,11 +39727,179 @@
    "activity": "squaring up the almond hull pile with a shovel",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 44984,
+   "name": "Tobias Ashgrove",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "marking berm limits on the alignment sheets",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 44985,
+   "name": "Serafina Draycott",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "totaling cut and fill for the first mile",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45008,
+   "name": "Soledad Duquesne",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "shaking a base course sample through the sieves",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45009,
+   "name": "Soledad Wainwright",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "breaking a seven day cylinder",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45025,
+   "name": "Linus Elkhart",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "charging a data collector for the morning shots",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45051,
+   "name": "Hadley Farrow",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "changing a bucket tooth on the excavator bucket",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45052,
+   "name": "Aurelia Castellan",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "greasing the scraper bowl pins",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45062,
+   "name": "Dalia Zamora",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the berm crown grade with a rod",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45063,
+   "name": "Ximena Zamora",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the nuclear gauge on a fill lift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45088,
+   "name": "Graciela Merriweather",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "tagging precast panels by wall and lift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45122,
+   "name": "Soledad Draycott",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling borrow fill to the berm",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 45123,
+   "name": "Perpetua Ravenhill",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on a centerline stake",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45124,
+   "name": "Florian Zamora",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "shooting the centerline with the total station",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45125,
+   "name": "Elias Galindo",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "waving a dump truck through the gate",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3298,
-  "newlyNamed": 1,
+  "awake": 3312,
+  "newlyNamed": 0,
   "duplicateNames": 0
  },
  "retired": [
