@@ -33861,18 +33861,6 @@
    "wokenBy": "the open orchard pecan crew"
   },
   {
-   "id": 38963,
-   "name": "Lazaro Fairbanks",
-   "chunk": [
-    2,
-    -4
-   ],
-   "builder": "agent-orange",
-   "activity": "counting the pipe stacked on the north headland",
-   "layer": 1,
-   "wokenBy": "the open orchard pecan crew"
-  },
-  {
    "id": 38971,
    "name": "Octavia Draycott",
    "chunk": [
@@ -39895,11 +39883,359 @@
    "activity": "waving a dump truck through the gate",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 45130,
+   "name": "Lazaro Fairbanks",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "browsing shelves for snacks",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45133,
+   "name": "Casimir Castellan",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the sidewalk to market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45135,
+   "name": "Silas Yarrow",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "sitting on porch reading",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45351,
+   "name": "Rosalia Farrow",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a loaded mixer on the truck scale",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45374,
+   "name": "Estevan Aldana",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "signing in on the morning safety sheet",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45375,
+   "name": "Thaddeus Larkspur",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "pouring coffee before the tailgate meeting",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45376,
+   "name": "Fausto Marquez",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the haul road traffic plan",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45396,
+   "name": "Jubal Yarrow",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "setting the mix design on the batch panel",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45397,
+   "name": "Linus Sheffield",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "logging batch tickets by the Zion minute",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45417,
+   "name": "Noemi Madrigal",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "filling a grease gun from the barrel pump",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45433,
+   "name": "Adan Oakhurst",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "marking the day's cut depth on the pit map",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45516,
+   "name": "Tobias Ibarra",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a trial load of concrete around the plant",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 45518,
+   "name": "Isidro Benavides",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling pit run to the berm fill stockpile",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 45519,
+   "name": "Emeric Merriweather",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "flagging a cement tanker into the yard",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45520,
+   "name": "Remy Cordero",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "running a slump cone test on the first load",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45521,
+   "name": "Juniper Redfern",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "casting test cylinders from the trial batch",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45522,
+   "name": "Noemi Iverson",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the aggregate bin levels",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45523,
+   "name": "Silas Hollister",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "hooking the tanker hose to the silo fill pipe",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45524,
+   "name": "Anselmo Barrientos",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "pumping diesel into a jerry can for the light plant",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45525,
+   "name": "Verena Wainwright",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "climbing into the excavator cab",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45526,
+   "name": "Nestor Cordero",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking pit floor grade with a laser receiver",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45527,
+   "name": "Micah Tafoya",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "setting the total station over a control point",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45528,
+   "name": "Graciela Fenwick",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "holding a prism pole beside a right of way hub",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45529,
+   "name": "Amos Saldana",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 4+40",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45538,
+   "name": "Evangeline Barrientos",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking stake out notes against the plans",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45539,
+   "name": "Quentin Loera",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "pinning the batch plant site plan on the wall",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45546,
+   "name": "Delfina Carrow",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a soil sample for moisture",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45556,
+   "name": "Saul Saldana",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "crimping a new hose for the excavator boom",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45557,
+   "name": "Anselmo Corbin",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "washing track rollers in the parts washer",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3312,
-  "newlyNamed": 0,
+  "awake": 3340,
+  "newlyNamed": 3,
   "duplicateNames": 0
  },
  "retired": [
@@ -41277,6 +41613,14 @@
    "chunk": [
     2,
     -3
+   ]
+  },
+  {
+   "id": 38963,
+   "name": "Lazaro Fairbanks",
+   "chunk": [
+    2,
+    -4
    ]
   }
  ]
