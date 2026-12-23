@@ -40231,11 +40231,299 @@
    "activity": "washing track rollers in the parts washer",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 45560,
+   "name": "Ramona Underhill",
+   "chunk": [
+    -1,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45732,
+   "name": "Wendell Varela",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "lacing steel toe boots at the locker bench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45733,
+   "name": "Marcelo Ambrose",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "filling a water jug from the ice cooler",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45752,
+   "name": "Flora Underhill",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "marking blue tops on the berm cross section",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45772,
+   "name": "Itzel Tafoya",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing brittlebush seed for the next tank",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45773,
+   "name": "Jericho Zamora",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting open a bale of wood fiber mulch",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45789,
+   "name": "Noemi Bellweather",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a fill on the water truck log",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45842,
+   "name": "Leocadia Bramwell",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving the water truck down the berm haul road",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 45844,
+   "name": "Eulalia Halloran",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "rolling the last lift on the berm crown",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 45845,
+   "name": "Fausto Stillwater",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "spraying hydroseed mulch on the south slope",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45846,
+   "name": "Gideon Prescott",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking crown grade with a rod on a blue top",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45847,
+   "name": "Mireya Kestrel",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving stakes through a straw wattle",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45848,
+   "name": "Remy Oakhurst",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "spotting the roller from the berm shoulder",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45849,
+   "name": "Beatriz Ambrose",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading berm lift densities off a tablet",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45850,
+   "name": "Esperanza Ravenhill",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "waving a hydroseed truck in off Tobosa Street",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45851,
+   "name": "Ramona Kestrel",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "swinging the fill arm over the water truck",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45852,
+   "name": "Leocadia Tafoya",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "shooting stake positions with the total station",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45853,
+   "name": "Elodie Winslow",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on the south right of way hub",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45854,
+   "name": "Serafina Benavides",
+   "chunk": [
+    14,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 7+00",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45859,
+   "name": "Leocadia Sandoval",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "tearing off a haul ticket for a driver",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45865,
+   "name": "Alba Ambrose",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "eating a burrito between haul loads",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45871,
+   "name": "Nestor Birchfield",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the sand moisture before the next batch",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45877,
+   "name": "Dorian Zepeda",
+   "chunk": [
+    13,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "logging grease points on the dozer lube card",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45885,
+   "name": "Amos Urrutia",
+   "chunk": [
+    12,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "plotting the berm cross sections for the crew",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3340,
-  "newlyNamed": 3,
+  "awake": 3364,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [

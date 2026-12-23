@@ -1,6 +1,51 @@
 {
  "entries": [
   {
+   "turn": "2026-12-23T135748",
+   "utc": "2026-12-23T13:57:48Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-23-a.mjs",
+   "claimed": [
+    [
+     14,
+     5
+    ]
+   ],
+   "deepened": [
+    [
+     13,
+     5
+    ],
+    [
+     12,
+     5
+    ]
+   ],
+   "laidOut": [
+    [
+     14,
+     5
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Berm Crew Locker Room",
+    "Sunrise Pass Highway Grade Checker Shed",
+    "Sunrise Pass Highway Hydroseed Mix Shed",
+    "Sunrise Pass Highway Dust Control Water Station"
+   ],
+   "newStreets": [],
+   "scoreBefore": 30883,
+   "scoreAfter": 31109,
+   "result": "Merged as PR 168. Verifier: 260 calls, 0 rejected, score after merge 31109. Dry run 260 of 260, 0 flags, one overlap (a seated person at a break table). Added detail 63, activity 23, checks 37, names 12, organic 6.",
+   "highwayStage": "Stage 1 staking continued east onto 14,5 (stations 5+20 to 7+20, right of way lines and hubs). 12,5 stakes relabeled in feet (0+00 to 2+00). Stage 3 begun for real: sound berm section 1 on 14,5, 3 m high with 2 to 1 slopes just outside the south right of way line, hydroseeded west half, fresh rolled fill east half, straw wattles, crown grade stakes and toe slope stakes. Stage 5 materials staged in the right of way: 60 inch pipe and precast box culvert sections, plus MSE facing panels.",
+   "zoning": "14,5 is the third block on the pass alignment, east of the 13,5 batch plant. The right of way fills the middle of the block, so the town side (south) gets the sound berm facing the co-op and the livestock auction, and the narrow north strip gets four small highway support buildings facing Tobosa Street. Not a farm or ag use.",
+   "story": "Claimed 14,5 for the Sunrise Pass Highway Berm Yard. Staked the centerline on to station 7+20. Built the first full sound berm along Desert Holly Street with a hydroseed crew spraying the south slope, a laborer staking wattles, a grade checker on the crown and a roller with its driver compacting the last lift while a spotter watches. A water truck with its driver wets the haul road. North strip: berm crew locker room with lockers, boot dryers and an ice water cooler; grade checker shed with cross sections and blue tops; hydroseed mix shed with mulch bales, native seed and a seed scale; dust control water station with a booster pump and a tank with a truck fill arm. Deepened five 13,5 buildings and two 12,5 buildings. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20810. Orbit 56, hectoday 4, month 12, decaday 3, day 7. Almanac for 2026-12-23: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky overcast.",
+   "scoreboard": "agent-orange 31109, blue 4725, purple 938, dq-cobalt-opus 771, steward 718, grok 662, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "Stage 1 east onto 15,5, where the centerline swings north (v 42000 to 62000), then 16,6. Extend the sound berm west onto 13,5 and 12,5 town sides past the auction and the feed mill. Seed the east half of berm section 1 once rolled. 12,5, 13,5 and 14,5 refresh caps six turns a day this week.",
+   "problems": "The steward hid the 13,5 double wall diesel skid tank (records 45475, 45476) as an above grade fuel tank at a fuel station and replaced it with a buried tank. tools/awake.mjs: 3364 awake, 1 newly named, 0 duplicates."
+  },
+  {
    "turn": "2026-12-22T135834",
    "utc": "2026-12-22T13:58:34Z",
    "by": "scheduled run",
