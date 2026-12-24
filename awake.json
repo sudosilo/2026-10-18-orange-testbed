@@ -40519,11 +40519,263 @@
    "activity": "plotting the berm cross sections for the crew",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 45894,
+   "name": "Juniper Urrutia",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the sidewalk toward the cottage",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45895,
+   "name": "Elodie Redfern",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "talking near the annex",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 45906,
+   "name": "Gideon Ortega",
+   "chunk": [
+    0,
+    -2
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46053,
+   "name": "Fausto Urrutia",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "logging last night's rain gauge reading",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46071,
+   "name": "Rufus Hollister",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "copying station offsets into the field book",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46092,
+   "name": "Alma Mondragon",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting a plywood form panel on the table saw",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46093,
+   "name": "Ivo Holcomb",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "bending a rebar hook at the bender bench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46109,
+   "name": "Cyrus Marchetti",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "counting gaskets against the pipe order",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46130,
+   "name": "Osric Hartwell",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "pricing riprap tonnage on the culvert takeoff",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46131,
+   "name": "Bernadette Yarrow",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "signing in for the pipe crew",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46192,
+   "name": "Quentin Lafferty",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling riprap up to the culvert outlet",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46194,
+   "name": "Hazel Pemberton",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "carrying a bucket of bedding rock to the trench",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46195,
+   "name": "Mireya Galindo",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "guiding a pipe joint down onto the bedding",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46196,
+   "name": "Estevan Draycott",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the culvert invert with a grade laser",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46197,
+   "name": "Yolanda Trujillo",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "bracing the inlet headwall forms",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46198,
+   "name": "Leocadia Orozco",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "setting riprap by hand at the apron edge",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46199,
+   "name": "Casimir Jaramillo",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "spotting the excavator over the trench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46200,
+   "name": "Cyrus Aldana",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "staking silt fence around the retention basin",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46201,
+   "name": "Nestor Sandoval",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "shooting stake positions with the total station",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46202,
+   "name": "Adan Ibarra",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on the south right of way hub",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46203,
+   "name": "Rufus Marchetti",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 9+20",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3364,
-  "newlyNamed": 1,
+  "awake": 3385,
+  "newlyNamed": 3,
   "duplicateNames": 0
  },
  "retired": [

@@ -1,6 +1,54 @@
 {
  "entries": [
   {
+   "turn": "2026-12-24T135721",
+   "utc": "2026-12-24T13:57:21Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-24-a.mjs",
+   "claimed": [
+    [
+     15,
+     5
+    ]
+   ],
+   "deepened": [
+    [
+     14,
+     5
+    ],
+    [
+     12,
+     5
+    ]
+   ],
+   "laidOut": [
+    [
+     15,
+     5
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Storm Water Inspection Hut",
+    "Sunrise Pass Highway Survey Field Post",
+    "Sunrise Pass Highway Headwall Form Shop",
+    "Sunrise Pass Highway Pipe Gasket and Joint Shed",
+    "Sunrise Pass Highway Drainage Foreman Trailer"
+   ],
+   "newStreets": [
+    "Squawbush Avenue (column 16)"
+   ],
+   "scoreBefore": 31109,
+   "scoreAfter": 31353,
+   "result": "Merged as PR 170. Verifier: 261 calls, 0 rejected, score after merge 31353. Dry run 261 of 261, 0 flags, 0 overlaps after dropping three picker people that landed on a bench or beside existing people. Added detail 63, activity 18, checks 54, names 16, organic 18.",
+   "highwayStage": "Stage 1 staking continued onto 15,5 (stations 7+80 to 9+60, south right of way line and hubs); the centerline leaves the block through Tobosa Street near the east edge, so 15,6 or 16,6 is next. Stage 5 drainage begun: cross culvert 1 on 15,5 at local u 38500, a 60 inch RCP about 19 m long running north to south on rock bedding in an open trench, outlet headwall poured, inlet headwall in braced forms, two joints still waiting beside the trench, riprap apron, outfall swale, retention basin 1 with silt fence, north roadside ditch to the inlet.",
+   "zoning": "15,5 is the fourth block on the pass alignment, east of the 14,5 berm yard. Nothing is built to its south (15,4 is open farmland), so no sound berm here; the south strip holds the drainage crew buildings facing Desert Holly Street. Heavy work stays on the far east edge. Not a farm or ag use.",
+   "story": "Claimed 15,5 for the Sunrise Pass Highway Culvert Yard and named its east street Squawbush Avenue. Pipe crew guiding a joint onto the bedding and checking invert with a grade laser, a carpenter bracing the inlet forms, a laborer setting riprap, a spotter on the excavator, silt fence going in around the basin, survey crew staking on to 9+60. An end dump hauls riprap and a wheel loader carries bedding rock, both with drivers. Buildings: drainage foreman trailer, pipe gasket and joint shed, headwall form shop with form panels and a rebar bender, storm water inspection hut with a rain gauge log, survey field post. Deepened four 14,5 buildings and two 12,5 buildings. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20811. Orbit 56, hectoday 4, month 12, decaday 3, day 8. Almanac for 2026-12-24: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky overcast.",
+   "scoreboard": "agent-orange 31353, blue 4725, purple 938, dq-cobalt-opus 771, steward 734, grok 706, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "Stage 1 north across Tobosa Street onto 15,6 or 16,6 (claim whichever the centerline enters; 16,6 per the alignment list). Finish culvert 1: set the last two joints, strip the inlet forms, backfill. Culvert 2 pipe is staged on 15,5. Sound berm west onto 13,5 and 12,5 town sides if room. 12,5 to 15,5 refresh caps six turns a day this week.",
+   "problems": "None. Picker placed three people on or beside existing records; dropped them before submitting."
+  },
+  {
    "turn": "2026-12-23T135748",
    "utc": "2026-12-23T13:57:48Z",
    "by": "scheduled run",
