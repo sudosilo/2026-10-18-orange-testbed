@@ -40677,30 +40677,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 46196,
-   "name": "Estevan Draycott",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "checking the culvert invert with a grade laser",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 46197,
-   "name": "Yolanda Trujillo",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "bracing the inlet headwall forms",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 46198,
    "name": "Leocadia Orozco",
    "chunk": [
@@ -40771,11 +40747,383 @@
    "activity": "driving a lath stake at station 9+20",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 46223,
+   "name": "Estevan Draycott",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking to the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46224,
+   "name": "Yolanda Trujillo",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "strolling the sidewalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46320,
+   "name": "Agustin Winslow",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "practicing paddle signals for the Tobosa closure",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46337,
+   "name": "Graciela Northcott",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "swapping batteries in barricade warning lamps",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46358,
+   "name": "Zelda Kestrel",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "squeegeeing a ROAD WORK AHEAD legend onto a blank",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46359,
+   "name": "Micah Gallardo",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "feeding orange sheeting into the vinyl plotter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46381,
+   "name": "Josefina Bramwell",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a lane closure permit for the pipe crew",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46382,
+   "name": "Soledad Stillwater",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "calling the flagger crew on the radio",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46446,
+   "name": "Hadley Fairbanks",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a load of barricades out to the crossing",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46448,
+   "name": "Tobias Inglewood",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "lifting a barrier section off the stack",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46449,
+   "name": "Mireya Juarez",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "counting cones into stacks of ten",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46450,
+   "name": "Verena Elkhart",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "strapping sandbags onto a barricade foot",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46451,
+   "name": "Dalia Solano",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "testing the arrow board lamps from the tongue",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46452,
+   "name": "Fausto Pemberton",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "typing the closure message into the sign controller",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46453,
+   "name": "Hollis Galindo",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the attenuator cushion hinge pins",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46514,
+   "name": "Evangeline Caballero",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a moisture tin on the lab balance",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46515,
+   "name": "Bernadette Pemberton",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "running a sieve stack on the shaker",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46530,
+   "name": "Florian Bramwell",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "photographing a core box under the stand light",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46549,
+   "name": "Lazaro Kestrel",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "filling out the daily drill report",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46564,
+   "name": "Emeric Birchfield",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "mixing grout to backfill boring B-1",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46599,
+   "name": "Noemi Valdivia",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "running the drill controls at the back of the rig",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46600,
+   "name": "Mercy Benavides",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a split spoon sample off the auger",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46601,
+   "name": "Tobias Orozco",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "logging blow counts for boring B-2",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46612,
+   "name": "Silas Galindo",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "logging soil layers at the edge of test pit TP-1",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46613,
+   "name": "Octavia Gallardo",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "bagging a bulk sample from the spoil pile",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46614,
+   "name": "Remy Juarez",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 11+60",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46615,
+   "name": "Abigail Halloran",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "sighting the total station back across Tobosa Street",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46616,
+   "name": "Aurelia Juarez",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on the north right of way line",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46618,
+   "name": "Anselmo Loera",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "driving sample bags up to the field lab",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46627,
+   "name": "Anselmo Inglewood",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "running a plate compactor on the backfill over the pipe",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46628,
+   "name": "Osric Underhill",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "grouting the last pipe joint at the inlet headwall",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3385,
-  "newlyNamed": 3,
+  "awake": 3414,
+  "newlyNamed": 2,
   "duplicateNames": 0
  },
  "retired": [
@@ -42161,6 +42509,22 @@
    "chunk": [
     2,
     -4
+   ]
+  },
+  {
+   "id": 46196,
+   "name": "Estevan Draycott",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 46197,
+   "name": "Yolanda Trujillo",
+   "chunk": [
+    15,
+    5
    ]
   }
  ]
