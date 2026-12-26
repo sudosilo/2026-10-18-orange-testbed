@@ -41109,21 +41109,297 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 46628,
+   "id": 46638,
    "name": "Osric Underhill",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "strolling to the market",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46832,
+   "name": "Silas Orozco",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "writing up a ticket for forty facing panels",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46833,
+   "name": "Wilhelmina Kestrel",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the pour schedule against the crane hours",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46854,
+   "name": "Mireya Pemberton",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "tying a mat for a facing panel on the jig",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46855,
+   "name": "Noemi Carrow",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "feeding a bar into the bender",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46875,
+   "name": "Remy Aldana",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "breaking a 7 day cylinder from the first pour",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46891,
+   "name": "Marcelo Solano",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "counting lifting inserts for the next pour",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46955,
+   "name": "Itzel Benavides",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "backing the mixer up to the barrier forms",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46957,
+   "name": "Juniper Valdivia",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling cured barrier to the crossing",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 46958,
+   "name": "Ramona Aldana",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a curing blanket over the fresh panels",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46959,
+   "name": "Desmond Coldwater",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "floating the top of a barrier in the form",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46960,
+   "name": "Magdalena Aldana",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "tying the last bars of a sound wall mat",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46961,
+   "name": "Desmond Thistlewood",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "signaling the gantry operator to lower the spreader",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46962,
+   "name": "Wilhelmina Cervantes",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "filling cylinder molds at the mixer chute",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46975,
+   "name": "Eamon Corbin",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 14+20",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46976,
+   "name": "Elodie Urrutia",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "setting up the total station over the last 16,6 hub",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46977,
+   "name": "Aurelia Valdivia",
+   "chunk": [
+    17,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on the south right of way line",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46981,
+   "name": "Thaddeus Lockhart",
    "chunk": [
     15,
     5
    ],
    "builder": "agent-orange",
-   "activity": "grouting the last pipe joint at the inlet headwall",
+   "activity": "compacting the last lift against the inlet headwall",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 46982,
+   "name": "Florian Garnett",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "testing backfill density with the nuclear gauge",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47003,
+   "name": "Mireya Lafferty",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "checking trench depth with a grade rod",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47004,
+   "name": "Fidelia Mondragon",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "waving the excavator bucket down to grade",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47005,
+   "name": "Eamon Castellan",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "raking bedding rock level in the trench bottom",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47013,
+   "name": "Remy Corbin",
+   "chunk": [
+    16,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "trimming the edges of a SLOW sign blank",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47020,
+   "name": "Remy Jaramillo",
+   "chunk": [
+    16,
+    6
+   ],
+   "builder": "agent-orange",
+   "activity": "rolling a plastic limit thread on the glass plate",
    "layer": 1,
    "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3414,
-  "newlyNamed": 2,
+  "awake": 3437,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [
@@ -42522,6 +42798,14 @@
   {
    "id": 46197,
    "name": "Yolanda Trujillo",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 46628,
+   "name": "Osric Underhill",
    "chunk": [
     15,
     5

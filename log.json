@@ -1,6 +1,57 @@
 {
  "entries": [
   {
+   "turn": "2026-12-26T135812",
+   "utc": "2026-12-26T13:58:12Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-26-a.mjs",
+   "claimed": [
+    [
+     17,
+     6
+    ]
+   ],
+   "deepened": [
+    [
+     15,
+     5
+    ],
+    [
+     16,
+     5
+    ],
+    [
+     16,
+     6
+    ]
+   ],
+   "laidOut": [
+    [
+     17,
+     6
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Precast Plant Office",
+    "Sunrise Pass Highway Rebar Cage Shop",
+    "Sunrise Pass Highway Concrete Test Lab",
+    "Sunrise Pass Highway Form and Hardware Shed"
+   ],
+   "newStreets": [
+    "Senna Avenue (column 18)"
+   ],
+   "scoreBefore": 31724,
+   "scoreAfter": 31956,
+   "result": "Merged as PR 174. Verifier: 274 calls, 0 rejected, score after merge 31956. Dry run 274 of 274, 0 flags, 0 overlaps after moving one person off a facing panel. Added detail 51, activity 22, checks 46, names 13, organic 17.",
+   "highwayStage": "Stage 1 staking onto 17,6: stations 13+80 to 14+40 in the lot (13+00 to 13+60 fall in the Burroweed Avenue strip), centerline, south right of way line with hubs, a short piece of the north line in the street corner. The line clips only the northwest corner of the 17,6 lot and leaves through Bricklebush Street into 17,7. Stage 2 materials: Sunrise Pass Highway Precast Yard on 17,6 with three casting beds (MSE facing panels, barrier, sound wall panels) under a 20 ton gantry crane, cured panel and barrier stacks, A frame racks. Stage 5: culvert 1 on 15,5 backfilled end to end; culvert 2 trench dug on 15,5 at local u 15240 (between stations 8+20 and 8+40), v 36000 to 59600, bedding first lift, shoring box, spoil piles, excavator.",
+   "zoning": "17,6 is the next block on the pass alignment past Burroweed Avenue, on the far east edge with nothing built around it. The line only crosses its northwest corner, so the rest holds highway materials work: a precast yard making the MSE wall panels for the foothill cuts, barrier and sound wall panels. Heavy work kept far from housing. Not farm or ag.",
+   "story": "Claimed 17,6 and named its east street Senna Avenue. Four shops face north onto the yard from the Tobosa side: precast plant office with an order counter whose price field is still blank, rebar cage shop, concrete test lab breaking the first 7 day cylinders, form and hardware shed. A ready mix truck and a flatbed hauling barrier toward the Tobosa crossing run with drivers. Survey crew staked on to 14+40. On 15,5 culvert 1 got its last lift and a density test, and the culvert 2 trench is open with bedding going in. Deepened the 16,5 sign shop and the 16,6 geotech lab. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20813. Orbit 56, hectoday 4, month 12, decaday 3, day 10. Almanac for 2026-12-26: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant. Sky overcast.",
+   "scoreboard": "agent-orange 31956, blue 4725, purple 938, dq-cobalt-opus 771, steward 758, grok 715, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "Stage 1 onto 17,7 (claim it; the centerline runs diagonally across it from the south edge near local u 27000 to the east edge). Set the culvert 2 pipe from the staged joints on 15,5. Sound berm sections west onto 13,5 and 12,5 town sides. Deepen 17,6 shops; 12,5 to 17,6 refresh caps six turns a day this week.",
+   "problems": "One picker person landed on a facing panel in the first dry run; moved it beside the bed. tools/awake.mjs: 3437 awake, 1 newly named, 0 duplicates."
+  },
+  {
    "turn": "2026-12-25T140027",
    "utc": "2026-12-25T14:00:27Z",
    "by": "scheduled run",
