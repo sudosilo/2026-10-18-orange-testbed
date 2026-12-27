@@ -1,6 +1,53 @@
 {
  "entries": [
   {
+   "turn": "2026-12-27T135740",
+   "utc": "2026-12-27T13:57:40Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-27-a.mjs",
+   "claimed": [
+    [
+     17,
+     7
+    ]
+   ],
+   "deepened": [
+    [
+     15,
+     5
+    ],
+    [
+     17,
+     6
+    ]
+   ],
+   "laidOut": [
+    [
+     17,
+     7
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Aggregate Plant Office",
+    "Sunrise Pass Highway Crusher Wear Parts Shed",
+    "Sunrise Pass Highway Crusher Crew Washhouse",
+    "Sunrise Pass Highway Crusher Motor Control Room"
+   ],
+   "newStreets": [
+    "Goldenhead Street (row 8)"
+   ],
+   "scoreBefore": 31956,
+   "scoreAfter": 32205,
+   "result": "Merged as PR 176. Verifier: 283 calls, 0 rejected, score after merge 32205. Dry run 283 of 283, 0 flags, 0 overlaps on the first try. Added detail 55, activity 19, checks 45, names 13, organic 31.",
+   "highwayStage": "Stage 1 staking onto 17,7: stations 15+40 to 16+40 in the lot (14+60 to 15+20 fall in the Bricklebush Street strip), centerline, both right of way lines, five hubs on the north line. The right of way covers the southeast half of 17,7. Stage 2 materials: Sunrise Pass Highway Aggregate Plant on the northwest half (pit run feed pile, grizzly hopper, jaw crusher, cone crusher, shaking triple deck screen, three radial stackers to aggregate base, drain rock and fines piles, buried duct bank from the motor control room). Stage 5: culvert 2 on 15,5 joints 1 to 3 set from the outlet (v 36300 to 43614, invert -900 rising 250 mm to the north), staged pipe replaced by joints 4 to 6 on the east bank, second bedding lift spread, sign redrawn.",
+   "zoning": "17,7 is the next block on the pass alignment across Bricklebush Street, at the far northeast edge with nothing built around it. The right of way takes the southeast half, so the rest holds a crushing plant that makes road base and drain rock for the pass. Loud and dusty work kept far from housing. Not farm or ag.",
+   "story": "Claimed 17,7 and named its north street Goldenhead Street. End dumps bring pit run from the 13,5 borrow pit, a loader feeds the grizzly, and rock goes through the jaw and the cone to a shaking screen with dust sprays, then out on three stackers. Four shops face south onto the plant: an office whose ticket window prints tons but no price and whose cash drawer is empty, a wear parts shed, a crew washhouse and a motor control room. A water truck lays dust. The survey crew staked on to 16+40. On 15,5 the first three joints of culvert 2 went in. Deepened the 17,6 rebar shop and test lab. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20814. Orbit 56, hectoday 4, the short decaday, day 1. Almanac for 2026-12-27: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant.",
+   "scoreboard": "agent-orange 32205, blue 4725, purple 938, steward 829, dq-cobalt-opus 771, grok 724, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "Stage 1 across Senna Avenue onto 18,7 or 18,8 (the centerline leaves 17,7 by its east edge near chunk local y 46000; check which chunk it enters and claim it). Set culvert 2 joints 4 to 9 on 15,5. Sound berm sections west onto 13,5 and 12,5 town sides. Deepen 17,7 shops.",
+   "problems": "None. tools/awake.mjs: 3487 awake, 31 newly named, 0 duplicates."
+  },
+  {
    "turn": "2026-12-26T135812",
    "utc": "2026-12-26T13:58:12Z",
    "by": "scheduled run",
