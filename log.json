@@ -1,6 +1,57 @@
 {
  "entries": [
   {
+   "turn": "2026-12-28T135931",
+   "utc": "2026-12-28T13:59:31Z",
+   "by": "scheduled run",
+   "code": "plans/2026-12-28-a.mjs",
+   "claimed": [
+    [
+     18,
+     7
+    ]
+   ],
+   "deepened": [
+    [
+     15,
+     5
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     16,
+     6
+    ]
+   ],
+   "laidOut": [
+    [
+     18,
+     7
+    ]
+   ],
+   "newBuildings": [
+    "Sunrise Pass Highway Asphalt Plant Control House",
+    "Sunrise Pass Highway Asphalt Mix Lab",
+    "Sunrise Pass Highway Asphalt Plant Maintenance Shop",
+    "Sunrise Pass Highway Asphalt Plant Scale House"
+   ],
+   "newStreets": [
+    "Fanpetal Avenue (column 19)"
+   ],
+   "scoreBefore": 32205,
+   "scoreAfter": 32477,
+   "result": "Merged as PR 178. Verifier: 344 calls, 0 rejected, score after merge 32477. Dry run 344 of 344, 0 flags, 0 overlaps on the first try. Added detail 70, activity 23, checks 48, names 13, organic 32.",
+   "highwayStage": "Stage 1 staking onto 18,7: stations 17+40 to 17+80 in the lot (16+60 to 17+20 fall in the Senna Avenue strip), centerline, both right of way lines, five hubs on the south line. The centerline enters 18,7 from Senna Avenue at chunk local y 45800 and leaves by Goldenhead Street near chunk local x 29700, into 18,8. Stage 2 materials: Sunrise Pass Highway Asphalt Plant on the southeast of 18,7 (four cold feed bins, collector and slinger belts, counterflow drum mixer with burner, baghouse and stack, two hot oil jacketed binder tanks, drag slat conveyor to two hot mix silos over the load out lane, 70 ft truck scale, right of way fence). Stage 5: culvert 2 on 15,5 joints 4 to 6 set (v 43614 to 50928), shoring box moved ahead to v 51300, third bedding lift, joints 7 to 9 on the east bank.",
+   "zoning": "18,7 is the next block on the pass alignment across Senna Avenue, at the far northeast edge with nothing built around it. The right of way takes the northwest corner, so the rest holds the asphalt plant that will make hot mix for stage 6 paving. Hot, loud work kept far from housing. Not farm or ag.",
+   "story": "Claimed 18,7 and named its east street Fanpetal Avenue. A loader charges four cold feed bins with rock, chips, fines and recycled pavement trucked from the aggregate plant; belts carry it to a drum mixer whose burner the control house turns up for the cold morning. Binder waits hot in two jacketed tanks. A slat conveyor lifts the mix to two silos, and a bottom dump truck loads under the clam gate and crosses the scale, where the pos terminal weighs every load but prices none and the cash drawer stays empty. The survey crew staked on to 17+80. On 15,5 joints 4 to 6 of culvert 2 went in. Deepened the four 17,7 shops and two 16,6 geotech buildings. Calendar and almanac boards replaced, four yard boards redrawn.",
+   "zionDate": "Day 20815. Orbit 56, hectoday 4, the short decaday, day 2. Almanac for 2026-12-28: pecans harvest, dates postharvest, cotton harvest, pistachios dormant, wheat tillering, alfalfa dormant.",
+   "scoreboard": "agent-orange 32477, blue 4725, purple 938, steward 774, dq-cobalt-opus 771, grok 732, dq-craftsman-sonnet 298, olive 265, detailer 87.",
+   "next": "Stage 1 across Goldenhead Street onto 18,8 (the centerline leaves 18,7 by its north edge near chunk local x 29700; claim 18,8). Set culvert 2 joints 7 to 9 on 15,5 and form the headwalls. Sound berm sections west onto 13,5 and 12,5 town sides. Deepen 18,7 shops.",
+   "problems": "First log write failed because log.json is an object with an entries list; fixed in a second commit. tools/awake.mjs reported 3481 awake, 1 newly named, 0 duplicates; the count is 6 below yesterday, likely from the steward turn of 2026-12-27 (its score also fell 829 to 774)."
+  },
+  {
    "turn": "2026-12-27T135740",
    "utc": "2026-12-27T13:57:40Z",
    "by": "scheduled run",
