@@ -41923,11 +41923,287 @@
    "activity": "writing up the blow counts for the day",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 47748,
+   "name": "Calla Fenwick",
+   "chunk": [
+    -3,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47752,
+   "name": "Alba Holcomb",
+   "chunk": [
+    -4,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "checking the mailbox",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47901,
+   "name": "Ximena Orozco",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "swapping a worn cutting edge on the dozer blade",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47902,
+   "name": "Hazel Stillwater",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "crimping a new hydraulic hose for the scraper",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47903,
+   "name": "Wilhelmina Trujillo",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "pulling a final drive cover off a parked dozer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47926,
+   "name": "Eulalia Varela",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "writing the morning fuel tally on the clipboard",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47945,
+   "name": "Estevan Carrow",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "checking a scraper tire for cuts before it goes back on",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47968,
+   "name": "Pascual Marchetti",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "marking today's cut and fill on the grading sheets",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47989,
+   "name": "Nestor Lafferty",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "signing the tailgate sheet before the shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 47990,
+   "name": "Dorian Barrientos",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "filling a thermos at the coffee urn",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48035,
+   "name": "Marcelo Fairbanks",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "blading the ruts out of the yard haul lane",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 48036,
+   "name": "Anselmo Zamora",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "walking around the scraper for the pre start check",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48037,
+   "name": "Mireya Benavides",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "greasing the scraper bowl pins",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48038,
+   "name": "Lucian Hollister",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "fueling the motor grader at the island",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48050,
+   "name": "Alma Orozco",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "driving a lath stake at station 19+60",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48051,
+   "name": "Fausto Underhill",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "shooting the line across Goldenhead Street with the total station",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48064,
+   "name": "Valentin Carrow",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "nailing a kicker brace on the outlet headwall form",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48065,
+   "name": "Anselmo Marchetti",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "tying rebar mats for the inlet headwall",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48066,
+   "name": "Zacarias Inglewood",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "pushing joint 8 home with the pipe puller",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48071,
+   "name": "Dorian Coldwater",
+   "chunk": [
+    18,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "calling the paving foreman about the first load",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48076,
+   "name": "Thaddeus Olivares",
+   "chunk": [
+    18,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a cooled puck on the lab scale",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48082,
+   "name": "Graciela Barrientos",
+   "chunk": [
+    18,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "coiling a welding lead after the repair",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48086,
+   "name": "Abigail Ibarra",
+   "chunk": [
+    18,
+    7
+   ],
+   "builder": "agent-orange",
+   "activity": "handing a load ticket out the window",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3481,
-  "newlyNamed": 1,
+  "awake": 3504,
+  "newlyNamed": 2,
   "duplicateNames": 0
  },
  "retired": [
