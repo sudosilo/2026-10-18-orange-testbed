@@ -42117,42 +42117,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 48064,
-   "name": "Valentin Carrow",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "nailing a kicker brace on the outlet headwall form",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 48065,
-   "name": "Anselmo Marchetti",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "tying rebar mats for the inlet headwall",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 48066,
-   "name": "Zacarias Inglewood",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "pushing joint 8 home with the pipe puller",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 48071,
    "name": "Dorian Coldwater",
    "chunk": [
@@ -42199,11 +42163,299 @@
    "activity": "handing a load ticket out the window",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 48094,
+   "name": "local resident",
+   "chunk": [
+    -4,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "watering the front garden",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48095,
+   "name": "Valentin Carrow",
+   "chunk": [
+    -4,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "walking the dog along the sidewalk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48230,
+   "name": "Lazaro Madrigal",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "counting strap bundles against the wall shipping list",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48231,
+   "name": "Lazaro Saldana",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "printing a pick ticket for tomorrow's strap load",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48253,
+   "name": "Eulalia Escamilla",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "checking strap lengths against the wall elevation drawing",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48272,
+   "name": "Ximena Varela",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "shaking a backfill sample through the sieve stack",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48291,
+   "name": "Alba Juarez",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "tagging a frayed sling out of service",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48309,
+   "name": "Clementine Coldwater",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "scrubbing backfill dust off his forearms at the trough",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48371,
+   "name": "Tobias Merriweather",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "hauling a bucket of select backfill to the mockup wall",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 48372,
+   "name": "Graciela Zamora",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "running a plate tamper over the backfill lift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48373,
+   "name": "Isidro Underhill",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "checking the mockup panel batter with a level",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48374,
+   "name": "Linus Iverson",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting the bands off a strap bundle",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48375,
+   "name": "Elias Fenwick",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "walking around the crane for its daily check",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48381,
+   "name": "Emeric Fenwick",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on station 21+40",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48397,
+   "name": "Rufus Cervantes",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "stacking stripped headwall form panels on the bank",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48398,
+   "name": "Amos Hartwell",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "rubbing out tie holes on the inlet headwall",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48399,
+   "name": "Celestina Lafferty",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "setting riprap stones by hand at the apron edge",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48400,
+   "name": "Oralia Underhill",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "spreading filter fabric ahead of the riprap",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48407,
+   "name": "Soledad Lockhart",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "reading fault codes off the grader with a laptop",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48408,
+   "name": "Cyrus Iverson",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "torquing track shoe bolts with an impact gun",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48413,
+   "name": "Delfina Trujillo",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "labeling an oil sample from the dozer final drive",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48417,
+   "name": "Lorena Corbin",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "reading tire pressures off the clipboard",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48422,
+   "name": "Lucian Blackwood",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "loading tomorrow's grade model onto a usb stick",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48426,
+   "name": "Quentin Birchfield",
+   "chunk": [
+    18,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "lacing work boots on the bench",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3504,
-  "newlyNamed": 2,
+  "awake": 3525,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [
@@ -43853,6 +44105,30 @@
    "chunk": [
     2,
     -3
+   ]
+  },
+  {
+   "id": 48064,
+   "name": "Valentin Carrow",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 48065,
+   "name": "Anselmo Marchetti",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 48066,
+   "name": "Zacarias Inglewood",
+   "chunk": [
+    15,
+    5
    ]
   }
  ]
