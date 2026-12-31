@@ -41337,42 +41337,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 47003,
-   "name": "Mireya Lafferty",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "checking trench depth with a grade rod",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 47004,
-   "name": "Fidelia Mondragon",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "waving the excavator bucket down to grade",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 47005,
-   "name": "Eamon Castellan",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "raking bedding rock level in the trench bottom",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 47013,
    "name": "Remy Corbin",
    "chunk": [
@@ -41589,30 +41553,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 47368,
-   "name": "Casimir Blackwood",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "pulling joint 3 home with a come along",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 47369,
-   "name": "Silas Ambrose",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "brushing lube on the gasket of joint 4",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 47376,
    "name": "Josefina Cordero",
    "chunk": [
@@ -41825,30 +41765,6 @@
    ],
    "builder": "agent-orange",
    "activity": "holding the prism rod on the south right of way hub",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 47712,
-   "name": "Magdalena Madrigal",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "sighting joint 5 against the pipe laser",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 47713,
-   "name": "Remy Carrow",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "checking the gasket gap on joint 6 with a feeler",
    "layer": 1,
    "wokenBy": "the children's game"
   },
@@ -42333,30 +42249,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 48397,
-   "name": "Rufus Cervantes",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "stacking stripped headwall form panels on the bank",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
-   "id": 48398,
-   "name": "Amos Hartwell",
-   "chunk": [
-    15,
-    5
-   ],
-   "builder": "agent-orange",
-   "activity": "rubbing out tie holes on the inlet headwall",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 48399,
    "name": "Celestina Lafferty",
    "chunk": [
@@ -42451,11 +42343,359 @@
    "activity": "lacing work boots on the bench",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 48429,
+   "name": "Mireya Lafferty",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "shopping for groceries",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48430,
+   "name": "Fidelia Mondragon",
+   "chunk": [
+    -1,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "watering the garden",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48557,
+   "name": "Flora Saldana",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "folding a stack of orange safety vests",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48558,
+   "name": "Osric Orozco",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "waiting for the dryer to finish his jeans",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48579,
+   "name": "Estevan Quintanilla",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "handing a room key across the check in counter",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48580,
+   "name": "Micah Kestrel",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "calling the wall crew yard on the base radio",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48620,
+   "name": "Ursula Urrutia",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "flipping pancakes on the flat top",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48621,
+   "name": "Gideon Quintanilla",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "scraping trays into the dish machine",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48622,
+   "name": "Amos Whitlock",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "ladling scrambled eggs on the serving line",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48623,
+   "name": "Magdalena Oakhurst",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "punching a meal ticket that prices nothing",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48624,
+   "name": "Wendell Northcott",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "eating breakfast before the morning shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48625,
+   "name": "Marcelo Elkhart",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the haul road map over coffee",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48626,
+   "name": "Mercy Ledesma",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "filling a thermos at the coffee urns",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48654,
+   "name": "Clementine Fairbanks",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "writing a letter home on the lower bunk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48684,
+   "name": "Lazaro Solano",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "lacing boots on the edge of a bunk",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48707,
+   "name": "Soledad Merriweather",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "eating a sack lunch packed for the field",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48708,
+   "name": "Dalia Quintanilla",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "playing dominoes before the shift bus",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48717,
+   "name": "Elias Valdivia",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "driving clean linen over to the bunkhouses",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 48733,
+   "name": "Jericho Whitlock",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "setting the total station over station 22+60",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48734,
+   "name": "Bernadette Lockhart",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "driving the lath at station 23+20",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48739,
+   "name": "Pascual Mondragon",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "running the plate compactor over the culvert 2 crown",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48740,
+   "name": "Basil Ibarra",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "taking a density reading over joint 7",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48741,
+   "name": "Lorena Inglewood",
+   "chunk": [
+    15,
+    5
+   ],
+   "builder": "agent-orange",
+   "activity": "spotting the loader dumping the last backfill lift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48747,
+   "name": "Eamon Hartwell",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "banding a fresh bundle of 20 ft straps",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48748,
+   "name": "Noemi Solano",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "checking strap galvanizing with a coating gauge",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48752,
+   "name": "Wendell Tafoya",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "marking the first wall station on the calendar",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48756,
+   "name": "Casimir Carrow",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "weighing a dried backfill sample on the balance",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48760,
+   "name": "Celestina Iverson",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the crane load chart for a two panel pick",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48764,
+   "name": "Sabina Urrutia",
+   "chunk": [
+    19,
+    8
+   ],
+   "builder": "agent-orange",
+   "activity": "restocking soap at the wash trough",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3525,
-  "newlyNamed": 1,
+  "awake": 3545,
+  "newlyNamed": 2,
   "duplicateNames": 0
  },
  "retired": [
@@ -44126,6 +44366,78 @@
   {
    "id": 48066,
    "name": "Zacarias Inglewood",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47003,
+   "name": "Mireya Lafferty",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47004,
+   "name": "Fidelia Mondragon",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47005,
+   "name": "Eamon Castellan",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47368,
+   "name": "Casimir Blackwood",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47369,
+   "name": "Silas Ambrose",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47712,
+   "name": "Magdalena Madrigal",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 47713,
+   "name": "Remy Carrow",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 48397,
+   "name": "Rufus Cervantes",
+   "chunk": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": 48398,
+   "name": "Amos Hartwell",
    "chunk": [
     15,
     5
