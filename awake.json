@@ -33537,18 +33537,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 38709,
-   "name": "Rufus Delacroix",
-   "chunk": [
-    5,
-    2
-   ],
-   "builder": "agent-orange",
-   "activity": "writing the field number on a new module",
-   "layer": 1,
-   "wokenBy": "the children's game"
-  },
-  {
    "id": 38716,
    "name": "Noemi Ashgrove",
    "chunk": [
@@ -38097,54 +38085,6 @@
    "wokenBy": "the children's game"
   },
   {
-   "id": 42929,
-   "name": "Tobias Winslow",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "cutting dead fronds off a Medjool with a pole saw",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 42930,
-   "name": "Quentin Yarrow",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "stripping the old fruit stalks from a palm",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 42931,
-   "name": "Jubal Madrigal",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "dragging a cut frond to the pile",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
-   "id": 42932,
-   "name": "Delfina Inglewood",
-   "chunk": [
-    4,
-    3
-   ],
-   "builder": "agent-orange",
-   "activity": "pitching fronds onto the trailer",
-   "layer": 1,
-   "wokenBy": "the date picking crew"
-  },
-  {
    "id": 42940,
    "name": "Hollis Ashgrove",
    "chunk": [
@@ -42691,11 +42631,251 @@
    "activity": "restocking soap at the wash trough",
    "layer": 1,
    "wokenBy": "the children's game"
+  },
+  {
+   "id": 48769,
+   "name": "Rufus Delacroix",
+   "chunk": [
+    -4,
+    -1
+   ],
+   "builder": "grok",
+   "activity": "checking the mailbox",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48893,
+   "name": "Dorian Birchfield",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "marking wash crossings on the foothill map",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48894,
+   "name": "Basil Birchfield",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "ordering 72 inch pipe for the first wash",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48913,
+   "name": "Oralia Iverson",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "counting 60 inch gaskets onto a cart",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48931,
+   "name": "Flora Farrow",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "signing out a pipe laser at the window",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48958,
+   "name": "Emeric Ashgrove",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "ripping plywood for a headwall form",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48959,
+   "name": "Basil Fairbanks",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "nailing a waler onto the wingwall gang form",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 48975,
+   "name": "Silas Ravenhill",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "printing a riprap weight ticket that prices nothing",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49018,
+   "name": "Evangeline Urrutia",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "forking a 72 inch joint down the pipe row",
+   "layer": 1,
+   "wokenBy": "the highway survey party"
+  },
+  {
+   "id": 49029,
+   "name": "Mercy Draycott",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "chalking joint numbers on the 72 inch pipe",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49030,
+   "name": "Octavia Yarrow",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "sorting riprap by size with a rock bar",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49031,
+   "name": "Cyrus Pemberton",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "cutting a length of filter fabric",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49047,
+   "name": "Celestina Kestrel",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "setting the total station over station 24+40",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49048,
+   "name": "Octavia Quarry",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "holding the prism pole on the grade break",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49049,
+   "name": "Bernadette Prescott",
+   "chunk": [
+    20,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "reading the ground shot off the total station",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49054,
+   "name": "Flora Elkhart",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "salting fried potatoes at the long table",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49055,
+   "name": "Celestina Delacroix",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "wiping down a dining bench",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49059,
+   "name": "Ramona Barrientos",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "setting an alarm for the 4 am shift",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49062,
+   "name": "Perpetua Elkhart",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "hanging a wet hat on the boot dryer",
+   "layer": 1,
+   "wokenBy": "the children's game"
+  },
+  {
+   "id": 49067,
+   "name": "Rosalia Loera",
+   "chunk": [
+    19,
+    9
+   ],
+   "builder": "agent-orange",
+   "activity": "emptying the dryer lint screen",
+   "layer": 1,
+   "wokenBy": "the children's game"
   }
  ],
  "counts": {
-  "awake": 3545,
-  "newlyNamed": 2,
+  "awake": 3560,
+  "newlyNamed": 1,
   "duplicateNames": 0
  },
  "retired": [
@@ -44441,6 +44621,46 @@
    "chunk": [
     15,
     5
+   ]
+  },
+  {
+   "id": 38709,
+   "name": "Rufus Delacroix",
+   "chunk": [
+    5,
+    2
+   ]
+  },
+  {
+   "id": 42929,
+   "name": "Tobias Winslow",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 42930,
+   "name": "Quentin Yarrow",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 42931,
+   "name": "Jubal Madrigal",
+   "chunk": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 42932,
+   "name": "Delfina Inglewood",
+   "chunk": [
+    4,
+    3
    ]
   }
  ]
